@@ -1282,6 +1282,7 @@
         <div class="stat-pill"><span id="lblTeams">Teams & Selections:</span> <strong id="statTeams">984</strong></div>
         <div class="stat-pill"><span id="lblLeagues">Leagues & Tournaments:</span> <strong id="statLeagues">43</strong></div>
         <div class="stat-pill"><span id="lblFormat">Format:</span> <strong>PNG 512×512</strong></div>
+        <div class="stat-pill"><span id="lblVersion">Version:</span> <strong id="statVersion">6.0.1</strong></div>
       </div>
     </header>
 
@@ -1408,6 +1409,7 @@
         lblTeams: "Teams & Selections:",
         lblLeagues: "Leagues & Tournaments:",
         lblFormat: "Format:",
+        lblVersion: "Version:",
         searchPlaceholder: "🔍 Search team by name or league (e.g. FC Barcelona, Arsenal, Argentina, Boca Juniors, Vissel Kobe)...",
         level1Title: "Level 1 • Continent / Category:",
         allContinents: "All Continents",
@@ -1470,6 +1472,7 @@
         lblTeams: "Equipos y Selecciones:",
         lblLeagues: "Ligas y Torneos:",
         lblFormat: "Formato:",
+        lblVersion: "Versión:",
         searchPlaceholder: "🔍 Buscar por nombre de equipo o liga (ej. FC Barcelona, Arsenal, Argentina, Boca Juniors, Vissel Kobe)...",
         level1Title: "Nivel 1 • Continente / Categoría:",
         allContinents: "Todos los Continentes",
@@ -1693,6 +1696,7 @@
     const lblTeams = document.getElementById("lblTeams");
     const lblLeagues = document.getElementById("lblLeagues");
     const lblFormat = document.getElementById("lblFormat");
+    const lblVersion = document.getElementById("lblVersion");
     const statTotalKits = document.getElementById("statTotalKits");
     const statTeams = document.getElementById("statTeams");
     const statLeagues = document.getElementById("statLeagues");
@@ -1750,6 +1754,7 @@
       lblTeams.textContent = dict.lblTeams;
       lblLeagues.textContent = dict.lblLeagues;
       lblFormat.textContent = dict.lblFormat;
+      lblVersion.textContent = dict.lblVersion;
       searchInput.placeholder = dict.searchPlaceholder;
       level1Title.textContent = dict.level1Title;
       colorFilterTitle.textContent = dict.colorFilterTitle;
