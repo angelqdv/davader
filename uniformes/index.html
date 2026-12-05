@@ -670,7 +670,9 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap;
     }
+    .kit-card-header-top > .kit-status-badge { margin-left: auto; }
 
     .badge-category-mini {
       font-size: 0.7rem;
@@ -1208,6 +1210,102 @@
       color: #7dd3fc;
       text-decoration: none;
     }
+
+    /* ==== Filtro por estado de versión 6.2.0 ==== */
+    .version-filter-box {
+      margin-top: 6px;
+      padding: 14px 16px;
+      background: #0b0e17;
+      border: 1px solid #20273a;
+      border-radius: 12px;
+    }
+    .version-filter-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .version-filter-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #e2e8f0;
+      text-transform: uppercase;
+    }
+    .version-filter-hint { font-size: 0.75rem; color: #94a3b8; }
+    .version-pills-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .version-pill {
+      cursor: pointer;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #cbd5e1;
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .version-pill:hover { border-color: #64748b; color: #fff; }
+    .version-pill .vp-count {
+      font-size: 0.7rem;
+      background: rgba(255,255,255,0.12);
+      padding: 1px 7px;
+      border-radius: 999px;
+    }
+    .version-pill.active { color: #fff; }
+    .version-pill[data-version="todos"].active { background: #7f1d1d; border-color: #991b1b; }
+    .version-pill[data-version="nuevo"].active { background: #0891b2; border-color: #06b6d4; }
+    .version-pill[data-version="actualizado"].active { background: #d97706; border-color: #f59e0b; }
+    .version-pill[data-version="sin_cambios"].active { background: #1e40af; border-color: #2563eb; }
+    .version-pill[data-version="retirado"].active { background: #7f1d1d; border-color: #b91c1c; }
+
+    /* Badges de estado en tarjetas y miniaturas */
+    .kit-status-badge {
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 5px;
+      color: #fff;
+      white-space: nowrap;
+    }
+    .kit-status-badge.nuevo { background: #0891b2; }
+    .kit-status-badge.actualizado { background: #d97706; }
+    .kit-status-badge.sin_cambios { background: #1e40af; }
+    .kit-status-badge.retirado { background: #7f1d1d; }
+    .kit-status-badge.compact { font-size: 0.55rem; padding: 1px 5px; }
+    .kit-status-origin { opacity: 0.8; font-weight: 700; margin-left: 4px; }
+    .kit-card-header-tags { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+    /* Banner de Historial (retirados) */
+    .history-banner {
+      display: none;
+      margin: 0 0 18px 0;
+      padding: 14px 18px;
+      background: linear-gradient(90deg, rgba(127,29,29,0.35), rgba(15,23,42,0.15));
+      border: 1px solid #7f1d1d;
+      border-left: 4px solid #b91c1c;
+      border-radius: 12px;
+      color: #fecaca;
+    }
+    .history-banner.show { display: block; }
+    .history-banner strong { color: #fff; }
+    .history-banner .history-version {
+      display: inline-block;
+      margin-left: 6px;
+      background: #7f1d1d;
+      color: #fff;
+      padding: 1px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
   </style>
 </head>
 <body class="theme-darth_vader">
@@ -1278,11 +1376,11 @@
         Each kit maintains its native high-quality 512×512 format, ready for Dream Team and editing.
       </p>
       <div class="stats-row">
-        <div class="stat-pill"><span id="lblTotalKits">Total Kits:</span> <strong id="statTotalKits">3,369</strong></div>
-        <div class="stat-pill"><span id="lblTeams">Teams & Selections:</span> <strong id="statTeams">984</strong></div>
+        <div class="stat-pill"><span id="lblTotalKits">Total Kits:</span> <strong id="statTotalKits">3,139</strong></div>
+        <div class="stat-pill"><span id="lblTeams">Teams & Selections:</span> <strong id="statTeams">911</strong></div>
         <div class="stat-pill"><span id="lblLeagues">Leagues & Tournaments:</span> <strong id="statLeagues">43</strong></div>
         <div class="stat-pill"><span id="lblFormat">Format:</span> <strong>PNG 512×512</strong></div>
-        <div class="stat-pill"><span id="lblVersion">Version:</span> <strong id="statVersion">6.0.1</strong></div>
+        <div class="stat-pill"><span id="lblVersion">Version:</span> <strong id="statVersion">6.2.0</strong></div>
       </div>
     </header>
 
@@ -1348,7 +1446,39 @@
           <button class="color-dot-btn" data-color="Pink" onclick="selectColorFilter('Pink')" title="Pink / Rosa" style="background-color: #ec4899;"></button>
         </div>
       </div>
+
+      <!-- Filtro por estado de versión 6.2.0 -->
+      <div class="version-filter-box">
+        <div class="version-filter-header">
+          <div class="version-filter-title" id="versionFilterTitle">Version 6.2.0 &bull; Kit Status:</div>
+          <div class="version-filter-hint" id="versionFilterHint">Compare against the archived 6.0.1 catalog</div>
+        </div>
+        <div class="version-pills-row" id="versionPillsRow">
+          <button class="version-pill active" data-version="" onclick="selectVersionFilter('')">
+            <span id="vpAllLabel">All</span><span class="vp-count" id="vpAllCount">0</span>
+          </button>
+          <button class="version-pill" data-version="nuevo" onclick="selectVersionFilter('nuevo')">
+            <span id="vpNewLabel">New</span><span class="vp-count" id="vpNewCount">0</span>
+          </button>
+          <button class="version-pill" data-version="actualizado" onclick="selectVersionFilter('actualizado')">
+            <span id="vpUpdatedLabel">Updated</span><span class="vp-count" id="vpUpdatedCount">0</span>
+          </button>
+          <button class="version-pill" data-version="sin_cambios" onclick="selectVersionFilter('sin_cambios')">
+            <span id="vpSameLabel">Unchanged</span><span class="vp-count" id="vpSameCount">0</span>
+          </button>
+          <button class="version-pill" data-version="historial" onclick="selectVersionFilter('historial')">
+            <span id="vpHistoryLabel">History (6.0.1)</span><span class="vp-count" id="vpHistoryCount">0</span>
+          </button>
+        </div>
+      </div>
     </section>
+
+    <!-- Banner de Historial (uniformes retirados) -->
+    <div class="history-banner" id="historyBanner">
+      <strong id="historyBannerTitle">History &mdash; archived 6.0.1 kits</strong>
+      <span id="historyBannerText">These kits were removed from the 6.2.0 main catalog. They are kept here with their original 6.0.1 assets for reference.</span>
+      <span class="history-version">6.0.1</span>
+    </div>
 
     <!-- Cuadrícula de Equipos -->
     <main class="kits-grid" id="kitsGrid"></main>
@@ -1420,8 +1550,23 @@
         lblFilterActive: "Filter:",
         allColors: "All Colors",
         txtAllColors: "All",
+        versionFilterTitle: "Version 6.2.0 - Kit Status:",
+        versionFilterHint: "Compare against the archived 6.0.1 catalog",
+        vpAll: "All",
+        vpNew: "New",
+        vpUpdated: "Updated",
+        vpSame: "Unchanged",
+        vpHistory: "History (6.0.1)",
+        historyTitle: "History - 6.0.1 archive",
+        historyText: "Kits retired in 6.2.0 plus the original 6.0.1 version of updated kits. Their 6.0.1 assets are preserved here for reference.",
+        statusNuevo: "New",
+        statusActualizado: "Updated",
+        statusSinCambios: "Unchanged",
+        statusRetirado: "Retired",
+        retiredFrom: "Retired from 6.2.0",
         viewCollection: "View Full Collection",
         silhouetteLabel: "Shirt, shorts & socks",
+        oldVersionLabel: "Original 6.0.1 image",
         availableKits: "available kits",
         noResults: "No teams found matching the selected criteria.",
         footerCopy: "eFootball kit and texture archive. Compiled and organized by D.A.V.A.D.E.R.",
@@ -1483,8 +1628,23 @@
         lblFilterActive: "Filtro:",
         allColors: "Todos los Colores",
         txtAllColors: "Todos",
+        versionFilterTitle: "Versi\u00f3n 6.2.0 - Estado de los Uniformes:",
+        versionFilterHint: "Comparado con el cat\u00e1logo archivado 6.0.1",
+        vpAll: "Todos",
+        vpNew: "Nuevos",
+        vpUpdated: "Actualizados",
+        vpSame: "Sin cambios",
+        vpHistory: "Historial (6.0.1)",
+        historyTitle: "Historial - archivo 6.0.1",
+        historyText: "Uniformes retirados en 6.2.0 y la versi\u00f3n original 6.0.1 de los uniformes actualizados. Sus im\u00e1genes 6.0.1 se conservan aqu\u00ed como referencia.",
+        statusNuevo: "Nuevo",
+        statusActualizado: "Actualizado",
+        statusSinCambios: "Sin cambios",
+        statusRetirado: "Retirado",
+        retiredFrom: "Retirado en 6.2.0",
         viewCollection: "Ver Colección Completa",
         silhouetteLabel: "Camiseta, pantaloneta y medias",
+        oldVersionLabel: "Imagen original 6.0.1",
         availableKits: "uniformes disponibles",
         noResults: "No se encontraron equipos con los criterios de búsqueda seleccionados.",
         footerCopy: "Archivo de texturas y uniformes eFootball. Recopilación y organización por D.A.V.A.D.E.R.",
@@ -1675,6 +1835,7 @@
     let selectedContinentFolder = "";
     let selectedLeague = "";
     let selectedColor = "";
+    let selectedVersion = "";
     let searchFilter = "";
     let currentModalTeam = null;
 
@@ -1711,6 +1872,21 @@
     const colorActiveName = document.getElementById("colorActiveName");
     const txtAllColors = document.getElementById("txtAllColors");
     const btnColorAll = document.getElementById("btnColorAll");
+    const versionFilterTitle = document.getElementById("versionFilterTitle");
+    const versionFilterHint = document.getElementById("versionFilterHint");
+    const vpAllLabel = document.getElementById("vpAllLabel");
+    const vpNewLabel = document.getElementById("vpNewLabel");
+    const vpUpdatedLabel = document.getElementById("vpUpdatedLabel");
+    const vpSameLabel = document.getElementById("vpSameLabel");
+    const vpHistoryLabel = document.getElementById("vpHistoryLabel");
+    const vpAllCount = document.getElementById("vpAllCount");
+    const vpNewCount = document.getElementById("vpNewCount");
+    const vpUpdatedCount = document.getElementById("vpUpdatedCount");
+    const vpSameCount = document.getElementById("vpSameCount");
+    const vpHistoryCount = document.getElementById("vpHistoryCount");
+    const historyBanner = document.getElementById("historyBanner");
+    const historyBannerTitle = document.getElementById("historyBannerTitle");
+    const historyBannerText = document.getElementById("historyBannerText");
     const kitsGrid = document.getElementById("kitsGrid");
     const modal = document.getElementById("kitModal");
     const modalContent = modal.querySelector(".modal-content");
@@ -1775,6 +1951,26 @@
       statTeams.textContent = CATALOG.length.toLocaleString(currentLang === "en" ? "en-US" : "es-ES");
       statLeagues.textContent = uniqueLeaguesCount.toString();
 
+      // Etiquetas y contadores del filtro por estado de versión
+      const fmt = n => n.toLocaleString(currentLang === "en" ? "en-US" : "es-ES");
+      const countStatus = s => CATALOG.reduce((n, t) => n + t.uniformes.filter(k => k.version_status === s).length, 0);
+      const historyKitsCount = (window.CATALOG_HISTORIAL || window.CATALOG_RETIRADOS || []).reduce((n, t) => n + t.uniformes.length, 0);
+      versionFilterTitle.textContent = dict.versionFilterTitle;
+      versionFilterHint.textContent = dict.versionFilterHint;
+      vpAllLabel.textContent = dict.vpAll;
+      vpNewLabel.textContent = dict.vpNew;
+      vpUpdatedLabel.textContent = dict.vpUpdated;
+      vpSameLabel.textContent = dict.vpSame;
+      vpHistoryLabel.textContent = dict.vpHistory;
+      vpAllCount.textContent = fmt(totalKitsCount);
+      vpNewCount.textContent = fmt(countStatus("nuevo"));
+      vpUpdatedCount.textContent = fmt(countStatus("actualizado"));
+      vpSameCount.textContent = fmt(countStatus("sin_cambios"));
+      vpHistoryCount.textContent = fmt(historyKitsCount);
+      historyBannerTitle.textContent = dict.historyTitle;
+      historyBannerText.textContent = dict.historyText;
+      historyBanner.classList.toggle("show", isHistoryMode());
+
       // Renderizar Niveles, Filtros y Cuadrícula
       renderContinentsNivel1();
       renderSubtierLeaguesDemoLayout();
@@ -1791,13 +1987,14 @@
     // ==========================================================
     function renderContinentsNivel1() {
       const dict = I18N[currentLang];
+      const source = activeCatalogSource();
       let html = "";
       let selectHtml = "";
 
       CONTINENT_ORDER.forEach(cFolder => {
         const count = cFolder === ""
-          ? CATALOG.length
-          : CATALOG.filter(t => t.continenteFolder === cFolder).length;
+          ? source.length
+          : source.filter(t => t.continenteFolder === cFolder).length;
         const label = dict.continents[cFolder] || cFolder;
         const isActive = (selectedContinentFolder === cFolder) ? "active" : "";
 
@@ -1839,9 +2036,10 @@
       const isEn = (currentLang === "en");
 
       // Filtrar equipos pertenecientes al continente seleccionado
-      const relevantTeams = selectedContinentFolder === "" 
-        ? CATALOG 
-        : CATALOG.filter(t => t.continenteFolder === selectedContinentFolder);
+      const source = activeCatalogSource();
+      const relevantTeams = selectedContinentFolder === ""
+        ? source
+        : source.filter(t => t.continenteFolder === selectedContinentFolder);
 
       // Agrupar ligas y contar equipos
       const leagueStats = {};
@@ -1946,19 +2144,76 @@
     }
 
     // ==========================================================
+    // FILTRO POR ESTADO DE VERSIÓN (6.2.0 / HISTORIAL 6.0.1)
+    // ==========================================================
+    function isHistoryMode() {
+      return selectedVersion === "historial";
+    }
+
+    function activeCatalogSource() {
+      return isHistoryMode() ? (window.CATALOG_HISTORIAL || window.CATALOG_RETIRADOS || []) : CATALOG;
+    }
+
+    function kitMatchesVersion(k) {
+      if (isHistoryMode()) return true; // history contains retired kits and previous versions of updated kits
+      if (!selectedVersion) return true;
+      return k.version_status === selectedVersion;
+    }
+
+    function visibleUniformes(t) {
+      return t.uniformes.filter(kitMatchesVersion);
+    }
+
+    function findTeam(cFolder, teamFolder, src) {
+      const list = src || activeCatalogSource();
+      return list.find(t => t.continenteFolder === cFolder && t.equipo === teamFolder);
+    }
+
+    function kitStatusBadge(k, dict) {
+      const status = k.version_status || "sin_cambios";
+      const key = status === "retirado" ? "statusRetirado"
+        : status === "nuevo" ? "statusNuevo"
+        : status === "actualizado" ? "statusActualizado"
+        : "statusSinCambios";
+      const versionTitle = k.version_origen
+        ? `v${k.version_origen}${k.version_destino ? ` → v${k.version_destino}` : ""}`
+        : "";
+      const origin = k.version_origen
+        ? ` <span class="kit-status-origin" title="${versionTitle}">v${k.version_origen}</span>`
+        : "";
+      return `<span class="kit-status-badge ${status}"${versionTitle ? ` title="${versionTitle}"` : ""}>${dict[key]}${origin}</span>`;
+    }
+
+    function selectVersionFilter(version) {
+      selectedVersion = version;
+      document.querySelectorAll(".version-pill").forEach(pill => {
+        pill.classList.toggle("active", (pill.dataset.version || "") === version);
+      });
+      historyBanner.classList.toggle("show", isHistoryMode());
+      renderContinentsNivel1();
+      renderSubtierLeaguesDemoLayout();
+      renderTeams();
+    }
+
+    // ==========================================================
     // RENDERIZADO DE LAS TARJETAS DE EQUIPO (GRID)
     // ==========================================================
     function renderTeams() {
       const dict = I18N[currentLang];
       const isEn = (currentLang === "en");
       const query = searchFilter.toLowerCase().trim();
+      const source = activeCatalogSource();
+      historyBanner.classList.toggle("show", isHistoryMode());
 
-      const filtered = CATALOG.filter(t => {
+      const filtered = source.filter(t => {
         const matchCont = (selectedContinentFolder === "") || (t.continenteFolder === selectedContinentFolder);
         const matchLeague = (selectedLeague === "") || (t.ligaFolder === selectedLeague || t.liga_en === selectedLeague || t.liga_es === selectedLeague);
 
+        const kits = visibleUniformes(t);
+        if (kits.length === 0) return false;
+
         // Filtro por color de camiseta
-        const matchColor = !selectedColor || t.uniformes.some(k => k.color_en === selectedColor);
+        const matchColor = !selectedColor || kits.some(k => k.color_en === selectedColor);
 
         if (!matchCont || !matchLeague || !matchColor) return false;
         if (!query) return true;
@@ -1980,15 +2235,16 @@
         const teamName = isEn ? (t.nombre_en || t.nombre) : (t.nombre_es || t.nombre);
         const leagueName = isEn ? (t.liga_en || t.liga) : (t.liga_es || t.liga);
         const continentName = isEn ? (t.continente_en || t.continente) : (t.continente_es || t.continente);
+        const kits = visibleUniformes(t);
 
         // Si hay un color seleccionado, mostrar directamente la camiseta que coincide con ese color
         let activeKitIndex = 0;
         if (selectedColor) {
-          const matchIdx = t.uniformes.findIndex(k => k.color_en === selectedColor);
+          const matchIdx = kits.findIndex(k => k.color_en === selectedColor);
           if (matchIdx !== -1) activeKitIndex = matchIdx;
         }
 
-        const activeKit = t.uniformes[activeKitIndex] || t.uniformes[0];
+        const activeKit = kits[activeKitIndex] || kits[0];
         const previewUrl = encodeURI(activeKit.ruta);
         const roleLabel = isEn ? (activeKit.rol_en || activeKit.rol) : (activeKit.rol_es || activeKit.rol);
         const kitColorName = isEn ? (activeKit.color_en || "Color") : (activeKit.color_es || "Color");
@@ -1997,15 +2253,16 @@
         const cardKey = `${t.continenteFolder}_${t.equipo}`;
 
         // Miniaturas en la barra inferior de la tarjeta
-        const thumbItems = t.uniformes.map((k, kIdx) => {
+        const thumbItems = kits.map((k, kIdx) => {
           const kUrl = encodeURI(k.ruta);
           const kRole = isEn ? (k.rol_en || k.rol) : (k.rol_es || k.rol);
           const isActive = (kIdx === activeKitIndex) ? "active" : "";
           const kColorName = isEn ? k.color_en : k.color_es;
+          const kStatus = k.version_status || "sin_cambios";
           return `
             <div class="kit-thumb-item ${isActive}" 
                  onclick="switchCardKit(event, '${t.continenteFolder}', '${t.equipo}', ${kIdx})"
-                 title="${kRole} (${kColorName})">
+                 title="${kRole} (${kColorName}) - ${kStatus}">
               <img class="kit-thumb-img" src="${kUrl}" alt="${kRole}" loading="lazy" decoding="async">
               <span>${kRole}</span>
             </div>
@@ -2017,12 +2274,15 @@
             <!-- Encabezado del Equipo: Liga, Categoría, Título y Botón Colección Completa (ARRIBA) -->
             <div class="kit-card-header">
               <div class="kit-card-header-top">
-                <span class="kit-league-tag" title="${leagueName}">${leagueName}</span>
-                <span class="badge-category-mini">${continentName}</span>
+                <div class="kit-card-header-tags">
+                  <span class="kit-league-tag" title="${leagueName}">${leagueName}</span>
+                  <span class="badge-category-mini">${continentName}</span>
+                </div>
+                ${kitStatusBadge(activeKit, dict)}
               </div>
               <h2 class="kit-team-title" title="${teamName}">${teamName}</h2>
               <button class="btn-action-primary" onclick="openModal('${t.continenteFolder}', '${t.equipo}')">
-                ${dict.viewCollection} (${t.uniformes.length})
+                ${dict.viewCollection} (${kits.length})
               </button>
             </div>
 
@@ -2058,10 +2318,12 @@
     // Cambio interactivo de uniforme dentro de la tarjeta
     function switchCardKit(event, cFolder, teamFolder, kitIndex) {
       event.stopPropagation();
-      const team = CATALOG.find(t => t.continenteFolder === cFolder && t.equipo === teamFolder);
-      if (!team || !team.uniformes[kitIndex]) return;
+      const team = findTeam(cFolder, teamFolder);
+      if (!team) return;
+      const kits = visibleUniformes(team);
+      if (!kits[kitIndex]) return;
 
-      const targetKit = team.uniformes[kitIndex];
+      const targetKit = kits[kitIndex];
       const cardKey = `${cFolder}_${teamFolder}`;
       const isEn = (currentLang === "en");
       const roleLabel = isEn ? (targetKit.rol_en || targetKit.rol) : (targetKit.rol_es || targetKit.rol);
@@ -2091,7 +2353,7 @@
     // MODAL DE DETALLE DEL EQUIPO (SIN BOTÓN DE DESCARGA)
     // ==========================================================
     function openModal(cFolder, teamFolder) {
-      const team = CATALOG.find(t => t.continenteFolder === cFolder && t.equipo === teamFolder);
+      const team = findTeam(cFolder, teamFolder);
       if (!team) return;
 
       currentModalTeam = team;
@@ -2104,13 +2366,14 @@
       const dict = I18N[currentLang];
       const isEn = (currentLang === "en");
       const t = currentModalTeam;
+      const kits = visibleUniformes(t);
 
       const teamName = isEn ? (t.nombre_en || t.nombre) : (t.nombre_es || t.nombre);
       const leagueName = isEn ? (t.liga_en || t.liga) : (t.liga_es || t.liga);
       const continentName = isEn ? (t.continente_en || t.continente) : (t.continente_es || t.continente);
 
       modalTeamName.textContent = teamName;
-      modalTeamMeta.textContent = `${continentName} • ${leagueName} • ${t.uniformes.length} ${dict.availableKits}`;
+      modalTeamMeta.textContent = `${continentName} • ${leagueName} • ${kits.length} ${dict.availableKits}`;
 
       // Visor 3D disponible para todos los uniformes con textura 3D incluida.
       // El listado se genera en visor3d/kits3d.js desde las texturas descargadas.
@@ -2124,24 +2387,27 @@
         const m = (k.silueta || "").match(/u\d+_[pg]\d+/);
         return m ? m[0] : null;
       };
-      const hayRender3D = t.uniformes.some(k => {
+      const esVersionAnterior = k => isHistoryMode() && k.version_status === "actualizado" && !!k.version_origen;
+      const hayRender3D = kits.some(k => {
+        if (esVersionAnterior(k)) return false;
         const id = kitIdDe(k);
         return id && RENDER3D_UNIFORMES[id];
       });
       modalContent.classList.toggle("modal-3d-team", hayRender3D);
 
-      modalKitsGrid.innerHTML = t.uniformes.map(k => {
+      modalKitsGrid.innerHTML = kits.map(k => {
         const roleLabel = isEn ? (k.rol_en || k.rol) : (k.rol_es || k.rol);
         const colorLabel = isEn ? k.color_en : k.color_es;
         const colorHex = k.color_hex || "#64748b";
         const kitId3D = kitIdDe(k);
+        const historicoActualizado = esVersionAnterior(k);
         const tiene3D = kitId3D && KITS_CON_VISOR_3D.has(kitId3D);
-        const render3D = tiene3D && RENDER3D_UNIFORMES[kitId3D];
+        const render3D = !historicoActualizado && tiene3D && RENDER3D_UNIFORMES[kitId3D];
         const imgSrc = render3D || k.combinada || k.ruta;
         const imgClase = render3D ? "modal-kit-combinada render3d" : (k.combinada ? "modal-kit-combinada" : "");
         const imgLabel = render3D
           ? (isEn ? "3D kit render" : "Render 3D del kit")
-          : dict.silhouetteLabel;
+          : (historicoActualizado ? dict.oldVersionLabel : dict.silhouetteLabel);
 
         return `
           <div class="modal-kit-card">
@@ -2149,12 +2415,13 @@
             ${(render3D || k.combinada) ? `<div class="modal-kit-combinada-label">${imgLabel}</div>` : ""}
             <div class="modal-kit-badges-row">
               <span class="modal-kit-badge">${roleLabel}</span>
+              ${kitStatusBadge(k, dict)}
               <span class="modal-color-tag">
                 <span class="badge-color-dot" style="background-color: ${colorHex};"></span>
                 <span>${colorLabel}</span>
               </span>
             </div>
-            ${tiene3D ? `<button class="modal-kit-3d-btn" data-kit3d="${kitId3D}" data-label="${teamName} · ${roleLabel}">${isEn ? "🧊 View 3D" : "🧊 Ver 3D"}</button>` : ""}
+            ${(tiene3D && !historicoActualizado) ? `<button class="modal-kit-3d-btn" data-kit3d="${kitId3D}" data-label="${teamName} · ${roleLabel}">${isEn ? "🧊 View 3D" : "🧊 Ver 3D"}</button>` : ""}
           </div>
         `;
       }).join("");

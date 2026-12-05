@@ -6,6 +6,7 @@ Esta carpeta conserva la base del catálogo de uniformes antes de actualizar a l
 
 - `catalogo_uniformes.json`: snapshot completo del catálogo 6.0.1.
 - `manifiesto.json`: manifiesto verificable con rutas, tamaños y hashes SHA-256 de las imágenes asociadas a cada uniforme.
+- `png/`: imágenes 6.0.1 de los 237 uniformes retirados y de los 311 uniformes actualizados (su versión anterior). Se usan en la sección Historial del catálogo 6.2.0.
 
 ## Datos del congelamiento
 
@@ -27,4 +28,4 @@ Esta carpeta conserva la base del catálogo de uniformes antes de actualizar a l
 
 ## Importante
 
-El snapshot y el manifiesto apuntan a las rutas actuales del catálogo. Los assets de la 6.0.1 no se duplican todavía para no duplicar espacio; se archivarán únicamente los uniformes que cambien o se eliminen cuando se procese la 6.2.0.
+El snapshot y el manifiesto apuntan a las rutas actuales del catálogo. En `png/` se conservan las imágenes 6.0.1 de los uniformes retirados y de los actualizados que fueron reemplazados por la 6.2.0, para que el Historial siga mostrando la versión anterior.
