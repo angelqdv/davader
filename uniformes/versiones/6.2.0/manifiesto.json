@@ -1,0 +1,2009 @@
+{
+  "schema": 1,
+  "version": "6.2.0",
+  "frozen_at": "2026-12-18T05:38:40.724150Z",
+  "source_commit": "4457652b8ec57cfa444812c4e1fd21c592e09783",
+  "source_catalog": "catalogo_uniformes.js",
+  "catalog_sha256": "29c7afaa73f5f06621b7962b3443725871b0aecf9f3f830ca899d05d30192ddf",
+  "counts": {
+    "teams": 911,
+    "uniformes_catalog": 3139,
+    "kit_ids": 2738,
+    "archive_pngs": 282,
+    "archive_bytes": 30500518,
+    "status_counts": {
+      "sin_cambios": 2821,
+      "actualizado": 311,
+      "nuevo": 7
+    },
+    "historial_entries": 231
+  },
+  "diff_from_previous_release": {
+    "base": "6.2.0",
+    "target": "6.2.1",
+    "changed_in_catalog": 282,
+    "removed_in_catalog": 0,
+    "added_not_in_catalog": [
+      "u1255_p3",
+      "u5082_p5"
+    ],
+    "archive_scope": "PNG front (ruta catalogo) de kits cuyo r_ll cambio en 6.2.1 o retirados; snapshot de catalogo completo 6.2.0"
+  },
+  "missing": [],
+  "files": [
+    {
+      "kit_id": "u0007_g1",
+      "ruta": "Equipos_Nacionales/Europa/Espana/Espana_Portero_Oficial.png",
+      "archive_path": "png/Equipos_Nacionales/Europa/Espana/Espana_Portero_Oficial.png",
+      "bytes": 162077,
+      "sha256": "cc94203fec0a7b4f431775613b57ac86328221cd89e7e89a25f45b9220b234e4"
+    },
+    {
+      "kit_id": "u0007_p1",
+      "ruta": "Equipos_Nacionales/Europa/Espana/Espana_Local.png",
+      "archive_path": "png/Equipos_Nacionales/Europa/Espana/Espana_Local.png",
+      "bytes": 151903,
+      "sha256": "ba12f5c3704667fc27a95a19b8e3ec117533e3825f64ee825a3ab955c5d6540b"
+    },
+    {
+      "kit_id": "u0007_p2",
+      "ruta": "Equipos_Nacionales/Europa/Espana/Espana_Visitante_Oficial.png",
+      "archive_path": "png/Equipos_Nacionales/Europa/Espana/Espana_Visitante_Oficial.png",
+      "bytes": 148853,
+      "sha256": "b21a5eb1cd0562e0f9867272246a9cddffc36075b0a66c42a2436cab44346d88"
+    },
+    {
+      "kit_id": "u0024_g1",
+      "ruta": "Equipos_Nacionales/Europa/Croacia/Croacia_Portero_Oficial.png",
+      "archive_path": "png/Equipos_Nacionales/Europa/Croacia/Croacia_Portero_Oficial.png",
+      "bytes": 157445,
+      "sha256": "182009bf82c967c7174a0beb452fc9deadfab0924637168b4f3eb728d26200f7"
+    },
+    {
+      "kit_id": "u0024_p1",
+      "ruta": "Equipos_Nacionales/Europa/Croacia/Croacia_Local.png",
+      "archive_path": "png/Equipos_Nacionales/Europa/Croacia/Croacia_Local.png",
+      "bytes": 139650,
+      "sha256": "a5e1f7ea061b12ce3f357e4a76d66f1992331db1c1e69db53f1078aa6e43b469"
+    },
+    {
+      "kit_id": "u0024_p2",
+      "ruta": "Equipos_Nacionales/Europa/Croacia/Croacia_Visitante_Oficial.png",
+      "archive_path": "png/Equipos_Nacionales/Europa/Croacia/Croacia_Visitante_Oficial.png",
+      "bytes": 146209,
+      "sha256": "9bba565a5cf810cc7bd342268ade0035f23877d54c95a7e926f24d1df0b11aec"
+    },
+    {
+      "kit_id": "u1493_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Buriram_United_F.C/Buriram_United_F.C._Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Buriram_United_F.C/Buriram_United_F.C._Portero_Oficial.png",
+      "bytes": 113241,
+      "sha256": "65a349fad158a28e5cd7cb6ae97e2c44c2ebf2e238e9b002887e779d535ce190"
+    },
+    {
+      "kit_id": "u1493_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Buriram_United_F.C/Buriram_United_F.C._Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Buriram_United_F.C/Buriram_United_F.C._Local.png",
+      "bytes": 110923,
+      "sha256": "7a52255917be816634bb59278257aedbfc6280b6ffb4a33586103ca95fe64d1c"
+    },
+    {
+      "kit_id": "u1493_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Buriram_United_F.C/Buriram_United_F.C._Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Buriram_United_F.C/Buriram_United_F.C._Visitante_Oficial.png",
+      "bytes": 111311,
+      "sha256": "4fc000a44475e0e48d38cc964733962cfa6dd467f4fffb228a097aac509e5488"
+    },
+    {
+      "kit_id": "u16530_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kashima_Antlers/Kashima_Antlers_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kashima_Antlers/Kashima_Antlers_Portero_Oficial.png",
+      "bytes": 135141,
+      "sha256": "00415fb9138abd3d0989c6847a70ac9379252385a06b34006487ffa0b1521da3"
+    },
+    {
+      "kit_id": "u16530_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kashima_Antlers/Kashima_Antlers_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kashima_Antlers/Kashima_Antlers_Local.png",
+      "bytes": 99639,
+      "sha256": "ba0314b625f3cab42c6d6e5b2fff6fa87e66e18cab9cdcaa3e916d36efd73b2e"
+    },
+    {
+      "kit_id": "u16530_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kashima_Antlers/Kashima_Antlers_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kashima_Antlers/Kashima_Antlers_Visitante_Oficial.png",
+      "bytes": 87306,
+      "sha256": "ff9943949955f8c903da84b44219b5439c312766d85174b31850e008425ca9a7"
+    },
+    {
+      "kit_id": "u16533_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kashiwa_Reysol/Kashiwa_Reysol_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kashiwa_Reysol/Kashiwa_Reysol_Portero_Oficial.png",
+      "bytes": 108405,
+      "sha256": "85b70b94bc2b0d0b0fb11f052f3275ae8ece3aa169679e6f7333220182adb31d"
+    },
+    {
+      "kit_id": "u16533_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kashiwa_Reysol/Kashiwa_Reysol_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kashiwa_Reysol/Kashiwa_Reysol_Local.png",
+      "bytes": 104118,
+      "sha256": "f0fdb9a52b1078b7f7ec64f98f9b8c77132332b20ecc97ce04836309f1068681"
+    },
+    {
+      "kit_id": "u16533_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kashiwa_Reysol/Kashiwa_Reysol_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kashiwa_Reysol/Kashiwa_Reysol_Visitante_Oficial.png",
+      "bytes": 100468,
+      "sha256": "db6494a34c5cddf10ed78a1d2422ee15bf860c9639169d606d6c14daa86f641c"
+    },
+    {
+      "kit_id": "u16540_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kyoto_Sanga_F.C/Kyoto_Sanga_F.C._Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kyoto_Sanga_F.C/Kyoto_Sanga_F.C._Portero_Oficial.png",
+      "bytes": 105966,
+      "sha256": "325596d8cccb1b679fae49f1b340a93ca7e9e8d1f6c59c054072091fedaabd2c"
+    },
+    {
+      "kit_id": "u16540_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kyoto_Sanga_F.C/Kyoto_Sanga_F.C._Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kyoto_Sanga_F.C/Kyoto_Sanga_F.C._Local.png",
+      "bytes": 93547,
+      "sha256": "02b6478ca5c3c6476e9b739d64bcdf39105c7d4a0112564bf23851d9dcd7d496"
+    },
+    {
+      "kit_id": "u16540_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Kyoto_Sanga_F.C/Kyoto_Sanga_F.C._Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Kyoto_Sanga_F.C/Kyoto_Sanga_F.C._Visitante_Oficial.png",
+      "bytes": 99218,
+      "sha256": "b802e91e7db99e7b6dac4534ce004249e4fdf7101297ae5f40964a725e9a9f13"
+    },
+    {
+      "kit_id": "u16541_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Gamba_Osaka/Gamba_Osaka_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Gamba_Osaka/Gamba_Osaka_Portero_Oficial.png",
+      "bytes": 109470,
+      "sha256": "0ce7fc0cb0d95858badcdfe87dab466603dac2da0cd1882bf0f743f238ea5886"
+    },
+    {
+      "kit_id": "u16541_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Gamba_Osaka/Gamba_Osaka_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Gamba_Osaka/Gamba_Osaka_Local.png",
+      "bytes": 86055,
+      "sha256": "eea4530e30215d223613cddbba550af1381033a7edfec6e570d89e265d195e9c"
+    },
+    {
+      "kit_id": "u16541_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Gamba_Osaka/Gamba_Osaka_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Gamba_Osaka/Gamba_Osaka_Visitante_Oficial.png",
+      "bytes": 103356,
+      "sha256": "60a122fe264b6ba55457a61efde65c574b90788f12e64f7a8b7b997addfac4ec"
+    },
+    {
+      "kit_id": "u16542_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Vissel_Kobe/Vissel_Kobe_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Vissel_Kobe/Vissel_Kobe_Portero_Oficial.png",
+      "bytes": 94286,
+      "sha256": "f3de72627002ad986adce123f870b6a8204393499e1b14329f112ed57e9e03db"
+    },
+    {
+      "kit_id": "u16542_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Vissel_Kobe/Vissel_Kobe_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Vissel_Kobe/Vissel_Kobe_Local.png",
+      "bytes": 90496,
+      "sha256": "7605bfa0cb8954fa2700136fd370e57e06f7c69bfa8821db1f9629811ed0aa11"
+    },
+    {
+      "kit_id": "u16542_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Vissel_Kobe/Vissel_Kobe_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Vissel_Kobe/Vissel_Kobe_Visitante_Oficial.png",
+      "bytes": 84943,
+      "sha256": "c682b9416da1214b7408b60c6e935fac8653f561d17b4a1b86495bd2c62e227a"
+    },
+    {
+      "kit_id": "u16663_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Jeonbuk_Hyundai_Motors/Jeonbuk_Hyundai_Motors_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Jeonbuk_Hyundai_Motors/Jeonbuk_Hyundai_Motors_Portero_Oficial.png",
+      "bytes": 108643,
+      "sha256": "bcc1b1d4210017835df2853f8a2bd8762b036fc9dc4092df6d9426b1c42edde5"
+    },
+    {
+      "kit_id": "u16663_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Jeonbuk_Hyundai_Motors/Jeonbuk_Hyundai_Motors_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Jeonbuk_Hyundai_Motors/Jeonbuk_Hyundai_Motors_Local.png",
+      "bytes": 107719,
+      "sha256": "f449f77da95cf60a14ac723cfd50a720ea70135308c15507015af6b2a15f1a40"
+    },
+    {
+      "kit_id": "u16663_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Jeonbuk_Hyundai_Motors/Jeonbuk_Hyundai_Motors_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Jeonbuk_Hyundai_Motors/Jeonbuk_Hyundai_Motors_Visitante_Oficial.png",
+      "bytes": 89567,
+      "sha256": "ee0029a63cf9826288785cd9dfd45e78c5ac3a6e0e79d9a2644f974b60aa83b4"
+    },
+    {
+      "kit_id": "u16665_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/FC_Pohang_Steelers/FC_Pohang_Steelers_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/FC_Pohang_Steelers/FC_Pohang_Steelers_Portero_Oficial.png",
+      "bytes": 130143,
+      "sha256": "367913c2317d22e7c776fddce3bc1f5d330423b9688fea225f17ab3473d47f25"
+    },
+    {
+      "kit_id": "u16665_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/FC_Pohang_Steelers/FC_Pohang_Steelers_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/FC_Pohang_Steelers/FC_Pohang_Steelers_Local.png",
+      "bytes": 102637,
+      "sha256": "0e186b3354e02303904bd97dbdbe0356ad12e80cfc97d3e5fcfa98285d4e0cb9"
+    },
+    {
+      "kit_id": "u16665_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/FC_Pohang_Steelers/FC_Pohang_Steelers_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/FC_Pohang_Steelers/FC_Pohang_Steelers_Visitante_Oficial.png",
+      "bytes": 93185,
+      "sha256": "12e5a02bc373af634243ab97ec473d5860a1f24a3be6a22d8a87f8805d3fcbb8"
+    },
+    {
+      "kit_id": "u16666_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Seoul/FC_Seoul_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Seoul/FC_Seoul_Portero.png",
+      "bytes": 106536,
+      "sha256": "b22c8c42d6cb100b1bf30604163d89d727c491c4f13733231de3ccf181b2a49d"
+    },
+    {
+      "kit_id": "u16666_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Seoul/FC_Seoul_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Seoul/FC_Seoul_Local.png",
+      "bytes": 98680,
+      "sha256": "8206ef592478d8fb9a621304f125faae79557f962a1e7cd88afc84f4ee893b56"
+    },
+    {
+      "kit_id": "u16666_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Seoul/FC_Seoul_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Seoul/FC_Seoul_Visitante.png",
+      "bytes": 96471,
+      "sha256": "0b0a413444dda701471acf542adad4f015d01427717dd355be8c788f1580b8cd"
+    },
+    {
+      "kit_id": "u16679_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Beijing_FC/Beijing_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Beijing_FC/Beijing_FC_Portero.png",
+      "bytes": 103879,
+      "sha256": "e59e426c7708be9763cfc57fabdcc6e30c321432ee80f419285a730320e0fcf8"
+    },
+    {
+      "kit_id": "u16679_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Beijing_FC/Beijing_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Beijing_FC/Beijing_FC_Local.png",
+      "bytes": 97438,
+      "sha256": "1b219dcba468d5c684cf6579c177a691f90b8126d4ddc2dce96fdd211b8eed96"
+    },
+    {
+      "kit_id": "u16679_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Beijing_FC/Beijing_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Beijing_FC/Beijing_FC_Visitante.png",
+      "bytes": 89016,
+      "sha256": "594709b9239f492a38893cb83fe890dc12512a6a95281edcf0c3f41ace0be84c"
+    },
+    {
+      "kit_id": "u17719_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ain_FC/Al_Ain_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ain_FC/Al_Ain_FC_Portero.png",
+      "bytes": 99118,
+      "sha256": "138216a973b39c084273c8c665390f729328d19ce791a7f13d7080b4c2b1b914"
+    },
+    {
+      "kit_id": "u17719_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ain_FC/Al_Ain_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ain_FC/Al_Ain_FC_Local.png",
+      "bytes": 114942,
+      "sha256": "64ae54aaeff3698339255719a4189b9510bac1cc24b84a6b10d75bbd3af89ca5"
+    },
+    {
+      "kit_id": "u17719_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ain_FC/Al_Ain_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ain_FC/Al_Ain_FC_Visitante.png",
+      "bytes": 94119,
+      "sha256": "3ec7c2cc6ce1e6374d1ef052e317e10016ca58a73d3b45090a492a6b3520b783"
+    },
+    {
+      "kit_id": "u17730_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Rayyan_SC/Al_Rayyan_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Rayyan_SC/Al_Rayyan_SC_Portero.png",
+      "bytes": 118240,
+      "sha256": "00e69ae0271f86a030bf414a59a224373703e901c58c1f1e08e1f38d436f83a0"
+    },
+    {
+      "kit_id": "u17730_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Rayyan_SC/Al_Rayyan_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Rayyan_SC/Al_Rayyan_SC_Local.png",
+      "bytes": 115189,
+      "sha256": "d1016554d10817529768c8bed984c6c8ed813969dd3568fa7665cb7dc6c971a9"
+    },
+    {
+      "kit_id": "u17730_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Rayyan_SC/Al_Rayyan_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Rayyan_SC/Al_Rayyan_SC_Visitante.png",
+      "bytes": 117636,
+      "sha256": "7693b023df2ab14929abab508a9363ec48eb56823665320b9f17ec8017b1a636"
+    },
+    {
+      "kit_id": "u17733_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ahli_Saudi_FC/Al_Ahli_Saudi_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ahli_Saudi_FC/Al_Ahli_Saudi_FC_Portero.png",
+      "bytes": 124855,
+      "sha256": "4489959615d1575b995e145b8688dedfd1c3d3de89ea3907134e094bd3b8750a"
+    },
+    {
+      "kit_id": "u17733_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ahli_Saudi_FC/Al_Ahli_Saudi_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ahli_Saudi_FC/Al_Ahli_Saudi_FC_Local.png",
+      "bytes": 118985,
+      "sha256": "17e2753e6f2e2aeeb5bd09a8c5ac4454b5622b6022d008a5cb37aaa9f20bc04b"
+    },
+    {
+      "kit_id": "u17733_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ahli_Saudi_FC/Al_Ahli_Saudi_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ahli_Saudi_FC/Al_Ahli_Saudi_FC_Visitante.png",
+      "bytes": 98841,
+      "sha256": "69f90829f8ec766ab147379fe41b5495e4358de5a3505cdc90781cba462b6b9e"
+    },
+    {
+      "kit_id": "u17734_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ittihad_Club/Al_Ittihad_Club_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ittihad_Club/Al_Ittihad_Club_Portero.png",
+      "bytes": 104882,
+      "sha256": "0634829c1a9903ca492929ecfce2fe84d80c42025032c413d8178a77d61873b7"
+    },
+    {
+      "kit_id": "u17734_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ittihad_Club/Al_Ittihad_Club_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ittihad_Club/Al_Ittihad_Club_Local.png",
+      "bytes": 111233,
+      "sha256": "1f7c3217a981b23abb6bb634f4c7180752adc98a37410bf5cbef6f8cb8cc31df"
+    },
+    {
+      "kit_id": "u17734_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ittihad_Club/Al_Ittihad_Club_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Ittihad_Club/Al_Ittihad_Club_Visitante.png",
+      "bytes": 105506,
+      "sha256": "c132eea8cd97a8eb1b5ebd8fe67c2dcfa97259c282fb3e8ce52ebce87db356d1"
+    },
+    {
+      "kit_id": "u17743_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Pakhtakor_FC/Pakhtakor_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Pakhtakor_FC/Pakhtakor_FC_Portero.png",
+      "bytes": 116491,
+      "sha256": "ed65545bd840794f835cfe339d90c3522961c8c8fd50129e74cd4cabeb009588"
+    },
+    {
+      "kit_id": "u17743_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Pakhtakor_FC/Pakhtakor_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Pakhtakor_FC/Pakhtakor_FC_Local.png",
+      "bytes": 92292,
+      "sha256": "b6c22dc719a157b663ff2706cc4df7a919c2fb4b7c9d1e3558bb63eaa17aca87"
+    },
+    {
+      "kit_id": "u17743_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Pakhtakor_FC/Pakhtakor_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Pakhtakor_FC/Pakhtakor_FC_Visitante.png",
+      "bytes": 99273,
+      "sha256": "e44d02e3100b1bdaae464839b1196987ef6508c738869e155aebf9f48763e4b4"
+    },
+    {
+      "kit_id": "u17872_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Gharafa_SC/Al_Gharafa_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Gharafa_SC/Al_Gharafa_SC_Portero.png",
+      "bytes": 108702,
+      "sha256": "e4c9a5215bc137aa70be82af3a5f0b842300ab2bed092c77b712cbaf8826802e"
+    },
+    {
+      "kit_id": "u17872_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Gharafa_SC/Al_Gharafa_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Gharafa_SC/Al_Gharafa_SC_Local.png",
+      "bytes": 104828,
+      "sha256": "8b325a14737afa60edaf9e60ddf5db206e61541ec891acc07b886946c700b3ee"
+    },
+    {
+      "kit_id": "u17872_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Gharafa_SC/Al_Gharafa_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Gharafa_SC/Al_Gharafa_SC_Visitante.png",
+      "bytes": 108753,
+      "sha256": "05be7644956ba1db8181bf3dcb86c15f2d7889abec4d0649f2ab183baa8650c3"
+    },
+    {
+      "kit_id": "u17873_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Hilal_SFC/Al_Hilal_SFC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Hilal_SFC/Al_Hilal_SFC_Portero.png",
+      "bytes": 125239,
+      "sha256": "8b4e4b5f3305a6364cd30659a950bbdf93444fb228cfac7d825d16aa2716f680"
+    },
+    {
+      "kit_id": "u17873_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Hilal_SFC/Al_Hilal_SFC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Hilal_SFC/Al_Hilal_SFC_Local.png",
+      "bytes": 115222,
+      "sha256": "ba328b73ce3ec540473eb965b4da29a1f46c3ea5e4833450c38b6280b9477106"
+    },
+    {
+      "kit_id": "u17873_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Hilal_SFC/Al_Hilal_SFC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Hilal_SFC/Al_Hilal_SFC_Visitante.png",
+      "bytes": 92626,
+      "sha256": "0ce09461f6f82ea6ec2380414df06c323553e0bafa147762b8ed5826af9c0c53"
+    },
+    {
+      "kit_id": "u17877_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Buriram_United_F.C/Buriram_United_F.C._Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Buriram_United_F.C/Buriram_United_F.C._Portero.png",
+      "bytes": 117501,
+      "sha256": "3d54cbf244562b690544aba3c058651c9a75d18fbb629f4c1997c02f03cef5b1"
+    },
+    {
+      "kit_id": "u17877_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Buriram_United_F.C/Buriram_United_F.C._Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Buriram_United_F.C/Buriram_United_F.C._Local.png",
+      "bytes": 125749,
+      "sha256": "45fe63b4617dc6f587e0bb8ce3b827a239a3c135ac3f48f8f7efc2905e6cfb86"
+    },
+    {
+      "kit_id": "u17877_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Buriram_United_F.C/Buriram_United_F.C._Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Buriram_United_F.C/Buriram_United_F.C._Visitante.png",
+      "bytes": 120559,
+      "sha256": "d3189cc29561d0a9844e731810ddb6e8b455342bab45bf134d1b2c5a68e528fc"
+    },
+    {
+      "kit_id": "u17960_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Esteghlal_FC/Esteghlal_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Esteghlal_FC/Esteghlal_FC_Portero.png",
+      "bytes": 106029,
+      "sha256": "ffd3d44f8bfef89cd09501bccc67aa2ecf48c5d63d11e5b64eed790857c65741"
+    },
+    {
+      "kit_id": "u17960_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Esteghlal_FC/Esteghlal_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Esteghlal_FC/Esteghlal_FC_Local.png",
+      "bytes": 89021,
+      "sha256": "6b7e517d12625f381bccfeec805a02f68501399349af51bf1032b56fcb966751"
+    },
+    {
+      "kit_id": "u17960_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Esteghlal_FC/Esteghlal_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Esteghlal_FC/Esteghlal_FC_Visitante.png",
+      "bytes": 86228,
+      "sha256": "2b3966731f5a463badc8654af34ddfce02d948b046d35de0ac7ce196f2598201"
+    },
+    {
+      "kit_id": "u18288_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Jazira_Club/Al_Jazira_Club_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Jazira_Club/Al_Jazira_Club_Portero.png",
+      "bytes": 74777,
+      "sha256": "dc8fd65d22a510b748c63162193bc34ee0214ab219864205b090445d5ab46783"
+    },
+    {
+      "kit_id": "u18288_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Jazira_Club/Al_Jazira_Club_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Jazira_Club/Al_Jazira_Club_Local.png",
+      "bytes": 90947,
+      "sha256": "d5eefbdfd459eef6c0f8d3ae38cf561772398345c0e1fc73f24351d723a2ceca"
+    },
+    {
+      "kit_id": "u18288_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Jazira_Club/Al_Jazira_Club_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Jazira_Club/Al_Jazira_Club_Visitante.png",
+      "bytes": 83055,
+      "sha256": "54dbfb6fb852bcfc80fc5bf8c4737394a1f46aee066ecba65efc0a6ac0c80bd1"
+    },
+    {
+      "kit_id": "u18756_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Machida_Zelvia/FC_Machida_Zelvia_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Machida_Zelvia/FC_Machida_Zelvia_Portero.png",
+      "bytes": 121348,
+      "sha256": "ec31ed296a007abf397f741fa0b2410b4a682fdfa8f0932b00dea09617344d35"
+    },
+    {
+      "kit_id": "u18756_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Machida_Zelvia/FC_Machida_Zelvia_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Machida_Zelvia/FC_Machida_Zelvia_Local.png",
+      "bytes": 101733,
+      "sha256": "b742accd86fa4566ed9bd937ecfc6718b9cc138abeb308968b48c4e2c639b509"
+    },
+    {
+      "kit_id": "u18756_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Machida_Zelvia/FC_Machida_Zelvia_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Machida_Zelvia/FC_Machida_Zelvia_Visitante.png",
+      "bytes": 90035,
+      "sha256": "634c2b109ad132d71b38e55c10a98919840eb59179756b64f9ca1b3921aea34a"
+    },
+    {
+      "kit_id": "u18961_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Nassr_FC/Al_Nassr_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Nassr_FC/Al_Nassr_FC_Portero.png",
+      "bytes": 98272,
+      "sha256": "35d4d260207cc541e84d72397bf139cd6895e036584a05a2bb9d8db04d4f70fe"
+    },
+    {
+      "kit_id": "u18961_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Nassr_FC/Al_Nassr_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Nassr_FC/Al_Nassr_FC_Local.png",
+      "bytes": 96112,
+      "sha256": "df16d14ed8d6a2535c9592b27f39bf20a919b53bcddda37d53ac25275004fcc4"
+    },
+    {
+      "kit_id": "u18961_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Nassr_FC/Al_Nassr_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Nassr_FC/Al_Nassr_FC_Visitante.png",
+      "bytes": 83004,
+      "sha256": "689064a7a147269c881a605df537f9c2517acc98c35cc5c4cb2192c8226bdae8"
+    },
+    {
+      "kit_id": "u18964_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Taawoun_FC/Al_Taawoun_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Taawoun_FC/Al_Taawoun_FC_Portero.png",
+      "bytes": 120856,
+      "sha256": "fa07b261fa04d43889f8ce1c890fec178e20927a94c47ac5e4f33d2c934b6348"
+    },
+    {
+      "kit_id": "u18964_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Taawoun_FC/Al_Taawoun_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Taawoun_FC/Al_Taawoun_FC_Local.png",
+      "bytes": 114189,
+      "sha256": "172fdc15ae7b3bebb94500c0dbb9bbbc229d167c908b98644810caeadf572880"
+    },
+    {
+      "kit_id": "u18964_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Taawoun_FC/Al_Taawoun_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Taawoun_FC/Al_Taawoun_FC_Visitante.png",
+      "bytes": 112748,
+      "sha256": "da9c165583cf0f914e96cc72aad5cfcf719787e2f2eb4ef5b46037ded91d6c1e"
+    },
+    {
+      "kit_id": "u18986_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Tractor_FC/Tractor_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Tractor_FC/Tractor_FC_Portero.png",
+      "bytes": 107616,
+      "sha256": "5f07615971c0b66bdba5cd2a5da2c443ade076274a22548959517b6e95e3d45a"
+    },
+    {
+      "kit_id": "u18986_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Tractor_FC/Tractor_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Tractor_FC/Tractor_FC_Local.png",
+      "bytes": 96072,
+      "sha256": "d168bc0de85ed5f7a46bafc08eb641ea2abf23f58136cf0ee88a7abca110ea4f"
+    },
+    {
+      "kit_id": "u18986_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Tractor_FC/Tractor_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Tractor_FC/Tractor_FC_Visitante.png",
+      "bytes": 91454,
+      "sha256": "e83e03aa22b570036c08d522446453716a842a3d1d33edf804a2f13d0d18962a"
+    },
+    {
+      "kit_id": "u20478_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Shanghai_Port_FC/Shanghai_Port_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Shanghai_Port_FC/Shanghai_Port_FC_Portero.png",
+      "bytes": 122942,
+      "sha256": "787d6b22e5df0c9bc47229dde62887d83c8380b161c00602e77d9bc828bef6c3"
+    },
+    {
+      "kit_id": "u20478_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Shanghai_Port_FC/Shanghai_Port_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Shanghai_Port_FC/Shanghai_Port_FC_Local.png",
+      "bytes": 97139,
+      "sha256": "d19da0819320594f54c208c002e37e3febcaac1850efaaea5f2d5d6f5e378ed6"
+    },
+    {
+      "kit_id": "u20478_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Shanghai_Port_FC/Shanghai_Port_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Shanghai_Port_FC/Shanghai_Port_FC_Visitante.png",
+      "bytes": 76868,
+      "sha256": "9a8669d0241af8fb0d02bdac6fd44a5eb8dc2c16346fbd896258d0bda1887b03"
+    },
+    {
+      "kit_id": "u20499_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Tampines_Rovers_FC/Tampines_Rovers_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Tampines_Rovers_FC/Tampines_Rovers_FC_Portero.png",
+      "bytes": 108086,
+      "sha256": "be0da8e7886cfd950bdfd155fc4b332034328f3752328eff56a1157a62b78c7a"
+    },
+    {
+      "kit_id": "u20499_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Tampines_Rovers_FC/Tampines_Rovers_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Tampines_Rovers_FC/Tampines_Rovers_FC_Local.png",
+      "bytes": 112860,
+      "sha256": "16399754f7cfa3415141b0e2666b609e9cc356649d8874a80a1a0806acab33ca"
+    },
+    {
+      "kit_id": "u20499_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Tampines_Rovers_FC/Tampines_Rovers_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Tampines_Rovers_FC/Tampines_Rovers_FC_Visitante.png",
+      "bytes": 108171,
+      "sha256": "132960b047bff1b471bf1de1f3878ae9e72ae1dc6b2f976d97ca01db7e6e0b6a"
+    },
+    {
+      "kit_id": "u20551_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Melbourne_Victory_FC/Melbourne_Victory_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Melbourne_Victory_FC/Melbourne_Victory_FC_Portero.png",
+      "bytes": 115176,
+      "sha256": "2166ab07b3dea963e14a5d00d2c9d0adc3a7115dcbcf8375cd8246398fff990e"
+    },
+    {
+      "kit_id": "u20551_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Melbourne_Victory_FC/Melbourne_Victory_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Melbourne_Victory_FC/Melbourne_Victory_FC_Local.png",
+      "bytes": 91178,
+      "sha256": "a9b8d17e46c2c1a14ff0230253f3210b20810517c0e9f83b0ad785af8b9db4e8"
+    },
+    {
+      "kit_id": "u20551_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Melbourne_Victory_FC/Melbourne_Victory_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Melbourne_Victory_FC/Melbourne_Victory_FC_Visitante.png",
+      "bytes": 96621,
+      "sha256": "545c85291ec9213cac1da5d04e8dee99a7b49603a6b50890d0aa9c856a66deb9"
+    },
+    {
+      "kit_id": "u20554_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Shorta_SC/Al_Shorta_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Shorta_SC/Al_Shorta_SC_Portero.png",
+      "bytes": 116138,
+      "sha256": "f6ecfb49f991bbcacea47bee69159dc79fccc986de4f07e2a739ddd74a87f63f"
+    },
+    {
+      "kit_id": "u20554_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Shorta_SC/Al_Shorta_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Shorta_SC/Al_Shorta_SC_Local.png",
+      "bytes": 102857,
+      "sha256": "c0389a0ce8171b325500285f9ea21a123932a33c4d603cb44bde77b6be5c2b62"
+    },
+    {
+      "kit_id": "u20554_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Shorta_SC/Al_Shorta_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Shorta_SC/Al_Shorta_SC_Visitante.png",
+      "bytes": 103707,
+      "sha256": "1c29a94134d4d334434ec235a39cae2299c9ae3112f9422df7fcc0d8e7d31893"
+    },
+    {
+      "kit_id": "u20555_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Kuwait_SC/Al_Kuwait_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Kuwait_SC/Al_Kuwait_SC_Portero.png",
+      "bytes": 119689,
+      "sha256": "5fc4c9975727d813a911bf41d7fc56145c62124f2a241971a83194f866d6e0e4"
+    },
+    {
+      "kit_id": "u20555_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Kuwait_SC/Al_Kuwait_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Kuwait_SC/Al_Kuwait_SC_Local.png",
+      "bytes": 102591,
+      "sha256": "488ce4b08480eafa58b5b75a2d471590ff506837552454a3ae7755fd1d9c0f45"
+    },
+    {
+      "kit_id": "u20555_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Kuwait_SC/Al_Kuwait_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Kuwait_SC/Al_Kuwait_SC_Visitante.png",
+      "bytes": 114224,
+      "sha256": "e1568797b7edff9a2aad9f15e3103d0d93cb589d38205bfdd355b5ddae68bcc1"
+    },
+    {
+      "kit_id": "u20557_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Sadd_SC/Al_Sadd_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Sadd_SC/Al_Sadd_SC_Portero.png",
+      "bytes": 116054,
+      "sha256": "e130214661acd8c668e6f931fcf4bcca217643b3a3ee023d51aa74c7cbb798f4"
+    },
+    {
+      "kit_id": "u20557_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Sadd_SC/Al_Sadd_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Sadd_SC/Al_Sadd_SC_Local.png",
+      "bytes": 87881,
+      "sha256": "1a55d4c3ded8e1d22ff7c60818432512b0e8a3387f9beb57471dbd3acc79282e"
+    },
+    {
+      "kit_id": "u20557_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Sadd_SC/Al_Sadd_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Sadd_SC/Al_Sadd_SC_Visitante.png",
+      "bytes": 89679,
+      "sha256": "b66f3d835a5b55b8eb9d4015e41ca9810d7fc65571d85214664d6ba6cfaab8dc"
+    },
+    {
+      "kit_id": "u20560_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Shabab_Al_Ahli_Dubai_FC/Shabab_Al_Ahli_Dubai_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Shabab_Al_Ahli_Dubai_FC/Shabab_Al_Ahli_Dubai_FC_Portero.png",
+      "bytes": 109235,
+      "sha256": "3e7b5deb4d364e2935f4d0349fae87f777f092bdc1f7b0fa1d993392d2c90c96"
+    },
+    {
+      "kit_id": "u20560_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Shabab_Al_Ahli_Dubai_FC/Shabab_Al_Ahli_Dubai_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Shabab_Al_Ahli_Dubai_FC/Shabab_Al_Ahli_Dubai_FC_Local.png",
+      "bytes": 109754,
+      "sha256": "e389157b01c13682f5911303ee0b47528c8d2a2ad93e785bc6be5cb6f8292683"
+    },
+    {
+      "kit_id": "u20560_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Shabab_Al_Ahli_Dubai_FC/Shabab_Al_Ahli_Dubai_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Shabab_Al_Ahli_Dubai_FC/Shabab_Al_Ahli_Dubai_FC_Visitante.png",
+      "bytes": 111933,
+      "sha256": "a8d714a66a15efee714de4f80d658ed2e0a5c9a0663a73a31bf31979be8e8b4b"
+    },
+    {
+      "kit_id": "u20562_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Nasaf/FC_Nasaf_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Nasaf/FC_Nasaf_Portero.png",
+      "bytes": 124474,
+      "sha256": "27d1b94a09191b59a70d6d81ce96502fb48f4bf203a42116995813ae61173814"
+    },
+    {
+      "kit_id": "u20562_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Nasaf/FC_Nasaf_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Nasaf/FC_Nasaf_Local.png",
+      "bytes": 108587,
+      "sha256": "704978107930f3894285c77ba2c6fccabf0fbe96de097c303f0f877e082da6b4"
+    },
+    {
+      "kit_id": "u20562_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/FC_Nasaf/FC_Nasaf_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/FC_Nasaf/FC_Nasaf_Visitante.png",
+      "bytes": 103131,
+      "sha256": "4be0577ea634bb127719ea8648878c69e3385f68dca70d37ef6c68a9d38eef0c"
+    },
+    {
+      "kit_id": "u21325_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/BG_Pathum_United_FC/BG_Pathum_United_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/BG_Pathum_United_FC/BG_Pathum_United_FC_Portero.png",
+      "bytes": 104608,
+      "sha256": "5d7cd8db22224ccb989a9f44d4e06a693a22bf8f18f447dc7b43715294ad0a32"
+    },
+    {
+      "kit_id": "u21325_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/BG_Pathum_United_FC/BG_Pathum_United_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/BG_Pathum_United_FC/BG_Pathum_United_FC_Local.png",
+      "bytes": 100297,
+      "sha256": "f20c2581e7159fc1f798191d59fce93fa76e5d64dc0fb409f83da58954c1d149"
+    },
+    {
+      "kit_id": "u21325_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/BG_Pathum_United_FC/BG_Pathum_United_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/BG_Pathum_United_FC/BG_Pathum_United_FC_Visitante.png",
+      "bytes": 100516,
+      "sha256": "6c7d7e2f26ea6c696e8f9265e24f9096ce57f26c2fe6520f5f45a4328370aeba"
+    },
+    {
+      "kit_id": "u21329_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Persib_Bandung/Persib_Bandung_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Persib_Bandung/Persib_Bandung_Portero.png",
+      "bytes": 110924,
+      "sha256": "74b7c8f9ae4bc52f5bf582de703621233fab7f7c6009480cc6c51952c1c12ad1"
+    },
+    {
+      "kit_id": "u21329_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Persib_Bandung/Persib_Bandung_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Persib_Bandung/Persib_Bandung_Local.png",
+      "bytes": 110984,
+      "sha256": "baa0134500d9e1261d8176c1a694541bb141e79cd4a8aa2a0dee9bba72b47b77"
+    },
+    {
+      "kit_id": "u21329_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Persib_Bandung/Persib_Bandung_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Persib_Bandung/Persib_Bandung_Visitante.png",
+      "bytes": 93777,
+      "sha256": "d33fc5421e85cc4223588dad92a5cfc57208b8eefdc056b17ff6b01bc7170475"
+    },
+    {
+      "kit_id": "u21330_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Kitchee_SC/Kitchee_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Kitchee_SC/Kitchee_SC_Portero.png",
+      "bytes": 126310,
+      "sha256": "53ef0943074eb1b63a9e456a7fe0108374b3f0a179c2f6cda44ee5d2f88e7b44"
+    },
+    {
+      "kit_id": "u21330_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Kitchee_SC/Kitchee_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Kitchee_SC/Kitchee_SC_Local.png",
+      "bytes": 108081,
+      "sha256": "7fe0930ff3757f994c852e925a6fbcbb1b270000746b3105129df68e3dbf1e26"
+    },
+    {
+      "kit_id": "u21330_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Kitchee_SC/Kitchee_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Kitchee_SC/Kitchee_SC_Visitante.png",
+      "bytes": 91631,
+      "sha256": "e0a329a41ffc8c410d5f47998f5248c82fc6c07a6c4d555fd48c365643bf5cd4"
+    },
+    {
+      "kit_id": "u21332_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Portero.png",
+      "bytes": 98928,
+      "sha256": "38670526fd96cf813794a14fe50e803150a8f6d353abb42c52084b695c29bb82"
+    },
+    {
+      "kit_id": "u21332_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Local.png",
+      "bytes": 94457,
+      "sha256": "af80824f816ce0a5f3c4ba08729efccdf68a0d1d0b360274a4ac36db22ad9e99"
+    },
+    {
+      "kit_id": "u21332_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Visitante.png",
+      "bytes": 94080,
+      "sha256": "8d16217e4431aabec281780e9967f36d0c6ec3d018c92c1d8297bd3b07cf6859"
+    },
+    {
+      "kit_id": "u21337_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Wahda_FC/Al_Wahda_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Wahda_FC/Al_Wahda_FC_Portero.png",
+      "bytes": 120836,
+      "sha256": "1588cd4fb520fcbe7f302e4ef89e9c68d2024a3766a66a0b504bbd02de614686"
+    },
+    {
+      "kit_id": "u21337_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Wahda_FC/Al_Wahda_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Wahda_FC/Al_Wahda_FC_Local.png",
+      "bytes": 114472,
+      "sha256": "965c69dbdb1342f750002e4af7b34e478662219dc5ff7096d91c21013496c409"
+    },
+    {
+      "kit_id": "u21337_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Wahda_FC/Al_Wahda_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Wahda_FC/Al_Wahda_FC_Visitante.png",
+      "bytes": 116372,
+      "sha256": "3ec94433c6a1ef98d66ea4b7148642ddf45a10c2f0336fd0885ddb06f336a7a1"
+    },
+    {
+      "kit_id": "u21339_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Nahda/Al_Nahda_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Nahda/Al_Nahda_Portero.png",
+      "bytes": 102921,
+      "sha256": "fb0d875623ced6eba9d18c52905555833ab07cce3c2cfc76673121124c20896e"
+    },
+    {
+      "kit_id": "u21339_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Nahda/Al_Nahda_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Nahda/Al_Nahda_Local.png",
+      "bytes": 92276,
+      "sha256": "b493fbc3d87a656a4a7e7e8994428fd1578c755ecc3f179598c1fc8e44082164"
+    },
+    {
+      "kit_id": "u21339_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Nahda/Al_Nahda_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Nahda/Al_Nahda_Visitante.png",
+      "bytes": 109730,
+      "sha256": "e9c291b7fce341313fbcddfe1d609ad96ea39e49ae84749b60b6091b97982fb1"
+    },
+    {
+      "kit_id": "u21516_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Adelaide_United_FC/Adelaide_United_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Adelaide_United_FC/Adelaide_United_FC_Portero.png",
+      "bytes": 96132,
+      "sha256": "70200dbdc882e3960309c33767a95ba12fedc60684d6d066de79a96792b6e66d"
+    },
+    {
+      "kit_id": "u21516_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Adelaide_United_FC/Adelaide_United_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Adelaide_United_FC/Adelaide_United_FC_Local.png",
+      "bytes": 107410,
+      "sha256": "33d329dd7ba1f2f233d03507ed9f1b82eb1bb1ffa915446fc9902c597e822019"
+    },
+    {
+      "kit_id": "u21516_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Adelaide_United_FC/Adelaide_United_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Adelaide_United_FC/Adelaide_United_FC_Visitante.png",
+      "bytes": 87069,
+      "sha256": "c11a2947b2561bd5e04c574f7c8547147a2c80466569ee92eaecbbd153e2f1c0"
+    },
+    {
+      "kit_id": "u21557_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Shanghai_Shenhua_FC/Shanghai_Shenhua_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Shanghai_Shenhua_FC/Shanghai_Shenhua_FC_Portero.png",
+      "bytes": 128046,
+      "sha256": "9c0783c151b8f8b6972a132026a72e548dba93cd6a3907775272b838eb665b46"
+    },
+    {
+      "kit_id": "u21557_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Shanghai_Shenhua_FC/Shanghai_Shenhua_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Shanghai_Shenhua_FC/Shanghai_Shenhua_FC_Local.png",
+      "bytes": 109003,
+      "sha256": "9edad3b84d0d77869ad2047984e8a798b07c1de6da005703f63ffab721490b0c"
+    },
+    {
+      "kit_id": "u21557_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Shanghai_Shenhua_FC/Shanghai_Shenhua_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Shanghai_Shenhua_FC/Shanghai_Shenhua_FC_Visitante.png",
+      "bytes": 105994,
+      "sha256": "01bb7af9d2184fe8d28809e1c266826e3fad8bd35e5e45b1b0d9008f49015348"
+    },
+    {
+      "kit_id": "u21771_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Air_Force_Club/Air_Force_Club_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Air_Force_Club/Air_Force_Club_Portero.png",
+      "bytes": 101702,
+      "sha256": "cc8f612244fa8b33686e2ca6e66d3c86d94ae7f259da265fb3a56aeb0c0fc648"
+    },
+    {
+      "kit_id": "u21771_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Air_Force_Club/Air_Force_Club_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Air_Force_Club/Air_Force_Club_Local.png",
+      "bytes": 121638,
+      "sha256": "14b51f3c0be3b97535b60ae60744de246085c0238b74dc4fb21a38a646789b17"
+    },
+    {
+      "kit_id": "u21771_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Air_Force_Club/Air_Force_Club_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Air_Force_Club/Air_Force_Club_Visitante.png",
+      "bytes": 119816,
+      "sha256": "4db38891ca8da1cf4533d8b7a9e4ed7355695e6f7a94daaa2feb34f4c3f0a4dd"
+    },
+    {
+      "kit_id": "u21772_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Wasl_FC/Al_Wasl_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Wasl_FC/Al_Wasl_FC_Portero.png",
+      "bytes": 135813,
+      "sha256": "02351a76bbeb8daa763bc40513c5503ba8b32fdc58a7ead1ef004baae9c1050a"
+    },
+    {
+      "kit_id": "u21772_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Wasl_FC/Al_Wasl_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Wasl_FC/Al_Wasl_FC_Local.png",
+      "bytes": 110114,
+      "sha256": "b2de0d852f66ae80ff5cb6af8edd86ffedcecd5e902084f6229459dde676f875"
+    },
+    {
+      "kit_id": "u21772_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Wasl_FC/Al_Wasl_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Wasl_FC/Al_Wasl_FC_Visitante.png",
+      "bytes": 134624,
+      "sha256": "61a7ca1cd7af125054f9abffc394c6039ac70516f2c5b9f61b5ca5c8cfc8c14a"
+    },
+    {
+      "kit_id": "u21785_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Port_FC/Port_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Port_FC/Port_FC_Portero.png",
+      "bytes": 115086,
+      "sha256": "574b72b3cd5b47ab92040bd3e995d7c3349a9eed5c9c552bda3c00b561ae5d25"
+    },
+    {
+      "kit_id": "u21785_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Port_FC/Port_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Port_FC/Port_FC_Local.png",
+      "bytes": 115275,
+      "sha256": "0372ee6b4cc97b1ce0a926666c05701849869c33bbb678c70007adb5431bf1db"
+    },
+    {
+      "kit_id": "u21785_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Port_FC/Port_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Port_FC/Port_FC_Visitante.png",
+      "bytes": 86585,
+      "sha256": "1562628252c04ac640a6616745adcba2ba6ba3c91b066aeb6048aad208f7cd75"
+    },
+    {
+      "kit_id": "u21787_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Ratchaburi_FC/Ratchaburi_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Ratchaburi_FC/Ratchaburi_FC_Portero.png",
+      "bytes": 96078,
+      "sha256": "b006cab1c2f01feb4e565b39d8ff6f6800e313ab017d7dc74622754699139634"
+    },
+    {
+      "kit_id": "u21787_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Ratchaburi_FC/Ratchaburi_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Ratchaburi_FC/Ratchaburi_FC_Local.png",
+      "bytes": 100915,
+      "sha256": "b16a17a75e42373807670549d2077a9a7076713433e81df0b430ed2f75d354ac"
+    },
+    {
+      "kit_id": "u21787_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Ratchaburi_FC/Ratchaburi_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Ratchaburi_FC/Ratchaburi_FC_Visitante.png",
+      "bytes": 106796,
+      "sha256": "65071391101da3b0c5b99bad2ac2d17b794848d963a4e4ca937f5f624fc93ce1"
+    },
+    {
+      "kit_id": "u21969_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Newcastle_Jets_FC/Newcastle_Jets_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Newcastle_Jets_FC/Newcastle_Jets_FC_Portero.png",
+      "bytes": 134398,
+      "sha256": "7d11b3bd4ea8055294494ad5d6e31830c3f250a2ec235015d552c3485c053d50"
+    },
+    {
+      "kit_id": "u21969_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Newcastle_Jets_FC/Newcastle_Jets_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Newcastle_Jets_FC/Newcastle_Jets_FC_Local.png",
+      "bytes": 110871,
+      "sha256": "7a552d47cecc2e9349075ef2821345b15b44b78926897032d4edd475b028314c"
+    },
+    {
+      "kit_id": "u21969_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Newcastle_Jets_FC/Newcastle_Jets_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Newcastle_Jets_FC/Newcastle_Jets_FC_Visitante.png",
+      "bytes": 93918,
+      "sha256": "a8eedd61dea42e9e90658792e577542ae90d0bd91b2c8cb142090f34e544a086"
+    },
+    {
+      "kit_id": "u21982_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Lion_City_Sailors_FC/Lion_City_Sailors_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Lion_City_Sailors_FC/Lion_City_Sailors_FC_Portero.png",
+      "bytes": 119041,
+      "sha256": "3d1cacc8da307c0e16618bb8774e80479f679395a8c14b2052d4f821d4816100"
+    },
+    {
+      "kit_id": "u21982_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Lion_City_Sailors_FC/Lion_City_Sailors_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Lion_City_Sailors_FC/Lion_City_Sailors_FC_Local.png",
+      "bytes": 90519,
+      "sha256": "a8c5f2081470f2f3dd3a86a890367d3c9916ca9491988650b646702ed572d6da"
+    },
+    {
+      "kit_id": "u21982_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Lion_City_Sailors_FC/Lion_City_Sailors_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Lion_City_Sailors_FC/Lion_City_Sailors_FC_Visitante.png",
+      "bytes": 106791,
+      "sha256": "5a7f7fe319d26b0fc98ffe9927ba3d9dc8be33dcbf221bf53e1e6047bfe318ba"
+    },
+    {
+      "kit_id": "u22155_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Viettel_FC/Viettel_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Viettel_FC/Viettel_FC_Portero.png",
+      "bytes": 114707,
+      "sha256": "7810845d77e855745b2576d42dae7f2eff6bf15ff901393266cb178dd97e08bb"
+    },
+    {
+      "kit_id": "u22155_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Viettel_FC/Viettel_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Viettel_FC/Viettel_FC_Local.png",
+      "bytes": 116259,
+      "sha256": "f6bf46b754970089bbcdc12ee23607c919bbb794bb7fc3fb4e6a617dc69e9598"
+    },
+    {
+      "kit_id": "u22155_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Viettel_FC/Viettel_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Viettel_FC/Viettel_FC_Visitante.png",
+      "bytes": 104330,
+      "sha256": "b03785cd50c28fa18d356939b222672d2553cb59f88baebff93e5cbf6365e900"
+    },
+    {
+      "kit_id": "u22296_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Daejeon_Hana_Citizen_FC/Daejeon_Hana_Citizen_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Daejeon_Hana_Citizen_FC/Daejeon_Hana_Citizen_FC_Portero.png",
+      "bytes": 107644,
+      "sha256": "934e6726fc0c43ab4f538293b8c6b60ce3dfbfd7f81e2bf160515e6f0db4c530"
+    },
+    {
+      "kit_id": "u22296_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Daejeon_Hana_Citizen_FC/Daejeon_Hana_Citizen_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Daejeon_Hana_Citizen_FC/Daejeon_Hana_Citizen_FC_Local.png",
+      "bytes": 99081,
+      "sha256": "22db3624f6441d7c1cd7c25f656b1ae8ca454fa3e39b34fd92d6ec3de6e6000d"
+    },
+    {
+      "kit_id": "u22296_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Daejeon_Hana_Citizen_FC/Daejeon_Hana_Citizen_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Daejeon_Hana_Citizen_FC/Daejeon_Hana_Citizen_FC_Visitante.png",
+      "bytes": 93321,
+      "sha256": "f78e0cecb8c20c3ee1792e13aed200ef4d3655324369047cc5dd90170b6463e8"
+    },
+    {
+      "kit_id": "u22297_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Gangwon_FC/Gangwon_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Gangwon_FC/Gangwon_FC_Portero.png",
+      "bytes": 112819,
+      "sha256": "6679594439fffde94dd9416e31621b8f44be6173df1c5230c4fce106f4c8b086"
+    },
+    {
+      "kit_id": "u22297_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Gangwon_FC/Gangwon_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Gangwon_FC/Gangwon_FC_Local.png",
+      "bytes": 111233,
+      "sha256": "6cb84d5307c9c45f814879481b6924b29b538132c44fb82db3f34c39ddd2603d"
+    },
+    {
+      "kit_id": "u22297_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Gangwon_FC/Gangwon_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Gangwon_FC/Gangwon_FC_Visitante.png",
+      "bytes": 96645,
+      "sha256": "48ebbd1f677a18bfe63e924853724ab391ea474d7aef02b9b3f73cf858cc01a3"
+    },
+    {
+      "kit_id": "u22318_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al-Faisaly_SC/Al-Faisaly_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al-Faisaly_SC/Al-Faisaly_SC_Portero.png",
+      "bytes": 102551,
+      "sha256": "fe27a3a16e5a15929f9c77fd9875c16ec70ae28c7972cd366d155694f70c2cbb"
+    },
+    {
+      "kit_id": "u22318_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al-Faisaly_SC/Al-Faisaly_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al-Faisaly_SC/Al-Faisaly_SC_Local.png",
+      "bytes": 131078,
+      "sha256": "3a309bf261ddd9ad91cd15535719b8682f321e585f1978869913d7d88b70b45e"
+    },
+    {
+      "kit_id": "u22318_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al-Faisaly_SC/Al-Faisaly_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al-Faisaly_SC/Al-Faisaly_SC_Visitante.png",
+      "bytes": 91942,
+      "sha256": "bea7fbfb7c8e3d329b2df12416431c93eff02a2aa76f9757aaf1655d08ce2815"
+    },
+    {
+      "kit_id": "u22320_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Seeb_Club/Al_Seeb_Club_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Seeb_Club/Al_Seeb_Club_Portero.png",
+      "bytes": 100315,
+      "sha256": "46cd8d34844523b14dfd0f8bd7b04059491af401256ec88b1839db6186aaf1d3"
+    },
+    {
+      "kit_id": "u22320_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Seeb_Club/Al_Seeb_Club_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Seeb_Club/Al_Seeb_Club_Local.png",
+      "bytes": 117097,
+      "sha256": "c31f4f8170a0e14d2bb8c9c5a763899cddd4d8597b7a411e592a70d89547d084"
+    },
+    {
+      "kit_id": "u22320_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Seeb_Club/Al_Seeb_Club_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Seeb_Club/Al_Seeb_Club_Visitante.png",
+      "bytes": 127334,
+      "sha256": "4b9d5f2e4932c4f024b3cbdbfdb5cd77b89514cddbad58a69187bd726701c948"
+    },
+    {
+      "kit_id": "u22420_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Khaldiya_SC/Al_Khaldiya_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Khaldiya_SC/Al_Khaldiya_SC_Portero.png",
+      "bytes": 111402,
+      "sha256": "64cd47867e1458c8765bfe0085758963bbc3bcc0fe00db9b6977ae084ab7c572"
+    },
+    {
+      "kit_id": "u22420_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Khaldiya_SC/Al_Khaldiya_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Khaldiya_SC/Al_Khaldiya_SC_Local.png",
+      "bytes": 106943,
+      "sha256": "9a12f4c5d8531a43d9f0bde982b8c83cd6e70d2dcd856e5ff17392798b26a288"
+    },
+    {
+      "kit_id": "u22420_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Khaldiya_SC/Al_Khaldiya_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Khaldiya_SC/Al_Khaldiya_SC_Visitante.png",
+      "bytes": 86383,
+      "sha256": "6146462c10dc2ad3f0178861ee2be116f8c41bd0595d3f519af003ad0a4d3d46"
+    },
+    {
+      "kit_id": "u22423_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/East_Bengal_FC/East_Bengal_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/East_Bengal_FC/East_Bengal_FC_Portero.png",
+      "bytes": 112790,
+      "sha256": "62d6efe4603a7ada1d337b5fa3fc5c2f5639b9d26a5aa2bf9fb176b1914b9e1c"
+    },
+    {
+      "kit_id": "u22423_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/East_Bengal_FC/East_Bengal_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/East_Bengal_FC/East_Bengal_FC_Local.png",
+      "bytes": 100694,
+      "sha256": "4a8ea281966f0fa8c05e2015e3ab9097f4cbb3553ddb6236a12e963597f5f9e8"
+    },
+    {
+      "kit_id": "u22423_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/East_Bengal_FC/East_Bengal_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/East_Bengal_FC/East_Bengal_FC_Visitante.png",
+      "bytes": 98758,
+      "sha256": "a12364804354601cd27302116965265d6163fc4e952c170812aea8398365f2d0"
+    },
+    {
+      "kit_id": "u22424_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Hussein_SC/Al_Hussein_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Hussein_SC/Al_Hussein_SC_Portero.png",
+      "bytes": 72941,
+      "sha256": "516204925ea6239de9e6e70aec7d17572ac4d8bb5e4fa5d3d3df07bfad7a1756"
+    },
+    {
+      "kit_id": "u22424_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Hussein_SC/Al_Hussein_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Hussein_SC/Al_Hussein_SC_Local.png",
+      "bytes": 95302,
+      "sha256": "d05eab9740554d7c1fa15819d9a43fe1de7cf01db48018d62f94fc736eb9a390"
+    },
+    {
+      "kit_id": "u22424_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Hussein_SC/Al_Hussein_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Hussein_SC/Al_Hussein_SC_Visitante.png",
+      "bytes": 85712,
+      "sha256": "abc82f4748b8beeb7fc20e4e5bc1e487e2081565ef277e2f5c50ee2bfceb955c"
+    },
+    {
+      "kit_id": "u22493_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Svay_Rieng_FC/Svay_Rieng_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Svay_Rieng_FC/Svay_Rieng_FC_Portero.png",
+      "bytes": 106332,
+      "sha256": "4b3204963e9f7fa5a6d9f20ca2a129de322b0baca4ddf4e62579c6bdffd82a79"
+    },
+    {
+      "kit_id": "u22493_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Svay_Rieng_FC/Svay_Rieng_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Svay_Rieng_FC/Svay_Rieng_FC_Local.png",
+      "bytes": 107220,
+      "sha256": "743977a32974a358c243747fcc82d067e6d8ca3f2e14d181329d61dd12c3ee52"
+    },
+    {
+      "kit_id": "u22493_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Svay_Rieng_FC/Svay_Rieng_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Svay_Rieng_FC/Svay_Rieng_FC_Visitante.png",
+      "bytes": 97089,
+      "sha256": "710bdec278f10fdf73e4480bc052fbc996e36a7f3bf3e47a7fe53e240ab182a2"
+    },
+    {
+      "kit_id": "u22498_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Cong_An_Hanoi_FC/Cong_An_Hanoi_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Cong_An_Hanoi_FC/Cong_An_Hanoi_FC_Portero.png",
+      "bytes": 120846,
+      "sha256": "79bec7699d09ac3110416d9458306977d1fa73d9183cf0f5d13ecc4f4a605865"
+    },
+    {
+      "kit_id": "u22498_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Cong_An_Hanoi_FC/Cong_An_Hanoi_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Cong_An_Hanoi_FC/Cong_An_Hanoi_FC_Local.png",
+      "bytes": 113364,
+      "sha256": "bbd6a56b352507d6c8c8a52ef2dfc51d24cfab5a1874757ca01b906dec037a5f"
+    },
+    {
+      "kit_id": "u22498_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Cong_An_Hanoi_FC/Cong_An_Hanoi_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Cong_An_Hanoi_FC/Cong_An_Hanoi_FC_Visitante.png",
+      "bytes": 121059,
+      "sha256": "fd5b6aead9e75c19366f3663eb7c14d828bd399ac32f9e53f20611a59737cfc9"
+    },
+    {
+      "kit_id": "u22574_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Muharraq_SC/Al_Muharraq_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Muharraq_SC/Al_Muharraq_SC_Portero.png",
+      "bytes": 88045,
+      "sha256": "a8d6f8b5d6c096ea9ce7971bb8fbcf5d0c5954d03914d74acfc0a9e2f0fb3304"
+    },
+    {
+      "kit_id": "u22574_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Muharraq_SC/Al_Muharraq_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Muharraq_SC/Al_Muharraq_SC_Local.png",
+      "bytes": 108886,
+      "sha256": "119bf1be42a227a0dfbd4b62c0336a8c1e69622108a584d1d04b90cc740459c0"
+    },
+    {
+      "kit_id": "u22574_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Al_Muharraq_SC/Al_Muharraq_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Al_Muharraq_SC/Al_Muharraq_SC_Visitante.png",
+      "bytes": 90647,
+      "sha256": "a4116f2746a2dfec307586cc1942e7d3059593ed10d5a5b8344fed5c2c1c3a1a"
+    },
+    {
+      "kit_id": "u22575_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Tai_Po_FC/Tai_Po_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Tai_Po_FC/Tai_Po_FC_Portero.png",
+      "bytes": 122254,
+      "sha256": "a8c6b10c45a7e9ecb37ef0d7133d71f1623d6606f42e30fe0339ac30f6a38d0c"
+    },
+    {
+      "kit_id": "u22575_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Tai_Po_FC/Tai_Po_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Tai_Po_FC/Tai_Po_FC_Local.png",
+      "bytes": 120046,
+      "sha256": "04334d354622f64909e6d9242c26aee86f561613d77e7e191643f4140f590589"
+    },
+    {
+      "kit_id": "u22575_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Tai_Po_FC/Tai_Po_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Tai_Po_FC/Tai_Po_FC_Visitante.png",
+      "bytes": 107880,
+      "sha256": "91afa48081a249c6d5c16e39eae5bd5588e1cb6eb3826eef311c2062661207f1"
+    },
+    {
+      "kit_id": "u22579_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Arkadag_FK/Arkadag_FK_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Arkadag_FK/Arkadag_FK_Portero.png",
+      "bytes": 102093,
+      "sha256": "88c66c0f1174f8732dc87f1f5237d626c7023c4528a6cc92ae6e2c4fb07e375a"
+    },
+    {
+      "kit_id": "u22579_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Arkadag_FK/Arkadag_FK_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Arkadag_FK/Arkadag_FK_Local.png",
+      "bytes": 77905,
+      "sha256": "0b507644646d2dcc9856cf3e5de9ebbf4c1b7a58a828ead35046184eba362ceb"
+    },
+    {
+      "kit_id": "u22579_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Arkadag_FK/Arkadag_FK_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Arkadag_FK/Arkadag_FK_Visitante.png",
+      "bytes": 89610,
+      "sha256": "5e426529b4cb33b8c311aec568f5946c5b64ddb733542a4ee30adb30f243138b"
+    },
+    {
+      "kit_id": "u22587_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Kuching_City_FC/Kuching_City_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Kuching_City_FC/Kuching_City_FC_Portero.png",
+      "bytes": 111522,
+      "sha256": "d68228e9b4e0374b395294b03e0f543563da211ac60de8cd56df34b411addf8c"
+    },
+    {
+      "kit_id": "u22587_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Kuching_City_FC/Kuching_City_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Kuching_City_FC/Kuching_City_FC_Local.png",
+      "bytes": 97239,
+      "sha256": "7a14669e907493dd1c0cd255aab610e7c9fa550c075dd288380804697cc3677f"
+    },
+    {
+      "kit_id": "u22587_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Kuching_City_FC/Kuching_City_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Kuching_City_FC/Kuching_City_FC_Visitante.png",
+      "bytes": 96370,
+      "sha256": "0a093e0e075a0f5cefd74fd056c7824423f2d59cf4115360c859f989db9dee18"
+    },
+    {
+      "kit_id": "u22702_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Phnom_Penh_Crown_FC/Phnom_Penh_Crown_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Phnom_Penh_Crown_FC/Phnom_Penh_Crown_FC_Portero.png",
+      "bytes": 126173,
+      "sha256": "9835ae7ca5ab4e9e12f3f2f1b2295414bfb172865b2a3475542697cedd14a95c"
+    },
+    {
+      "kit_id": "u22702_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Phnom_Penh_Crown_FC/Phnom_Penh_Crown_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Phnom_Penh_Crown_FC/Phnom_Penh_Crown_FC_Local.png",
+      "bytes": 121738,
+      "sha256": "b8be40400646143718cc406e9149d4aba0e9f08c8a178c75c6f63bab38863ccb"
+    },
+    {
+      "kit_id": "u22702_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Phnom_Penh_Crown_FC/Phnom_Penh_Crown_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Phnom_Penh_Crown_FC/Phnom_Penh_Crown_FC_Visitante.png",
+      "bytes": 130627,
+      "sha256": "de7f5c37d38b3e0025a9b6ea18d6431219a2e45a1c77ae3a21acaed1dad63874"
+    },
+    {
+      "kit_id": "u22703_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Gol_Gohar_Sirjan_FC/Gol_Gohar_Sirjan_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Gol_Gohar_Sirjan_FC/Gol_Gohar_Sirjan_FC_Portero.png",
+      "bytes": 121842,
+      "sha256": "d1ea9978120b2d0914bee3fc030f665af3a3bd1e0ee4741f218385da600f8669"
+    },
+    {
+      "kit_id": "u22703_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Gol_Gohar_Sirjan_FC/Gol_Gohar_Sirjan_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Gol_Gohar_Sirjan_FC/Gol_Gohar_Sirjan_FC_Local.png",
+      "bytes": 127904,
+      "sha256": "cef01e19b758ead303eed5ccfa587741387070d8011c60e09c455907b70b0844"
+    },
+    {
+      "kit_id": "u22703_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Two/Gol_Gohar_Sirjan_FC/Gol_Gohar_Sirjan_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Two/Gol_Gohar_Sirjan_FC/Gol_Gohar_Sirjan_FC_Visitante.png",
+      "bytes": 109060,
+      "sha256": "db6a12ccb85bbee80572c30ed21bc9903417f3f922b6d717da4f1a768daf695e"
+    },
+    {
+      "kit_id": "u22707_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Shamal_SC/Al_Shamal_SC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Shamal_SC/Al_Shamal_SC_Portero.png",
+      "bytes": 103550,
+      "sha256": "3255b6bc9290bc631baffbfc4a47b8c5053918c4c8836974572d377deca42efb"
+    },
+    {
+      "kit_id": "u22707_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Shamal_SC/Al_Shamal_SC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Shamal_SC/Al_Shamal_SC_Local.png",
+      "bytes": 89884,
+      "sha256": "3c4978084cbf43156d916d70d45cb5ff774382bd189e6376ed9c81936aaebd9b"
+    },
+    {
+      "kit_id": "u22707_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Shamal_SC/Al_Shamal_SC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Shamal_SC/Al_Shamal_SC_Visitante.png",
+      "bytes": 105227,
+      "sha256": "e416ca1191c688d9872c873d5c39d1b415fc76be8bcc1d3356d0373f8967c778"
+    },
+    {
+      "kit_id": "u22708_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Qadsiah_FC/Al_Qadsiah_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Qadsiah_FC/Al_Qadsiah_FC_Portero.png",
+      "bytes": 97577,
+      "sha256": "b0f8b442f8874bc7b8aba91c0d5a4edcd888683e5ad6cc73b1233b4a2d4f3e30"
+    },
+    {
+      "kit_id": "u22708_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Qadsiah_FC/Al_Qadsiah_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Qadsiah_FC/Al_Qadsiah_FC_Local.png",
+      "bytes": 113412,
+      "sha256": "88286880d88a6a5be639f3f5c6fb2a72a8691f04b54668857d0f8b5426fea5aa"
+    },
+    {
+      "kit_id": "u22708_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/Al_Qadsiah_FC/Al_Qadsiah_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/Al_Qadsiah_FC/Al_Qadsiah_FC_Visitante.png",
+      "bytes": 87954,
+      "sha256": "f738e95044f8979f25366b89ef28ca19cf3d15b7dd4ae019d650436c3bf1a8e5"
+    },
+    {
+      "kit_id": "u22709_g1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/FC_Neftchi_Fergana/FC_Neftchi_Fergana_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/FC_Neftchi_Fergana/FC_Neftchi_Fergana_Portero.png",
+      "bytes": 114997,
+      "sha256": "9844d900b7bf2d3693cb400cb5cbfafb8e3c972323c51a5cd780d43dfcde3d26"
+    },
+    {
+      "kit_id": "u22709_p1",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/FC_Neftchi_Fergana/FC_Neftchi_Fergana_Local.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/FC_Neftchi_Fergana/FC_Neftchi_Fergana_Local.png",
+      "bytes": 98763,
+      "sha256": "4c7ba6851228f0c8081ccddd1894a1f77fd64f130c72877568fa9a5ae06c36a0"
+    },
+    {
+      "kit_id": "u22709_p2",
+      "ruta": "Asia_-_Oceania/AFC_Champions_League_Elite/FC_Neftchi_Fergana/FC_Neftchi_Fergana_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/AFC_Champions_League_Elite/FC_Neftchi_Fergana/FC_Neftchi_Fergana_Visitante.png",
+      "bytes": 97549,
+      "sha256": "f721d355e10a72cdb66d9569a06435bc4bd2ab9fa25c5967a014c9fe15671778"
+    },
+    {
+      "kit_id": "u4175_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Chonburi_FC/Chonburi_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Chonburi_FC/Chonburi_FC_Portero.png",
+      "bytes": 92986,
+      "sha256": "884868845d50ed9fdd8af87d91ccd9bc83d1f20d498dae218e0e93a4f1f9b85f"
+    },
+    {
+      "kit_id": "u4175_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Chonburi_FC/Chonburi_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Chonburi_FC/Chonburi_FC_Local.png",
+      "bytes": 122374,
+      "sha256": "407c30d7c8946621cf345246173bdae306491c7f118fb4ef91b0a64c14d360fa"
+    },
+    {
+      "kit_id": "u4175_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Chonburi_FC/Chonburi_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Chonburi_FC/Chonburi_FC_Visitante.png",
+      "bytes": 100159,
+      "sha256": "b2d53d5cb2f6ec3ca99b1def3213b38c4c80e08e556f91b20d107bc7128649de"
+    },
+    {
+      "kit_id": "u4941_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/BG_Pathum_United_FC/BG_Pathum_United_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/BG_Pathum_United_FC/BG_Pathum_United_FC_Portero.png",
+      "bytes": 100860,
+      "sha256": "1745db2ad30d6f4ac8b33176f564e1f8f1b44a2111cbf275324aa56efd48ddd3"
+    },
+    {
+      "kit_id": "u4941_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/BG_Pathum_United_FC/BG_Pathum_United_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/BG_Pathum_United_FC/BG_Pathum_United_FC_Local.png",
+      "bytes": 102879,
+      "sha256": "7461df6b461df1177e861cd3091dcaecb092b28b3d997b4de587023ecf47eff7"
+    },
+    {
+      "kit_id": "u4941_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/BG_Pathum_United_FC/BG_Pathum_United_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/BG_Pathum_United_FC/BG_Pathum_United_FC_Visitante.png",
+      "bytes": 103584,
+      "sha256": "20b9d2040d8f45d1b764e24e4cc789f4dd60fcfd59a087ee9fb621e038eeaf2a"
+    },
+    {
+      "kit_id": "u4948_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Portero.png",
+      "bytes": 141115,
+      "sha256": "6ff4c3d540bdc0d50d8e27e55db531fdab3444788439086ca5f71804f357bee5"
+    },
+    {
+      "kit_id": "u4948_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Local.png",
+      "bytes": 107538,
+      "sha256": "d119ea635947d72945bcd0a77038ee9b18da2ae3aab34145b8e8ba3bda848e0e"
+    },
+    {
+      "kit_id": "u4948_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Johor_Darul_Ta_zim_FC/Johor_Darul_Ta_zim_FC_Visitante.png",
+      "bytes": 99674,
+      "sha256": "cb294d77ab63af506989f57e53f4f77167a22f75f9ae269434f514448b2d1d32"
+    },
+    {
+      "kit_id": "u5394_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/True_Bangkok_United_FC/True_Bangkok_United_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/True_Bangkok_United_FC/True_Bangkok_United_FC_Portero.png",
+      "bytes": 97731,
+      "sha256": "e89e2cc6b06b276d09c342e29ac155e764757db70fd39d41f009f312dafd77ab"
+    },
+    {
+      "kit_id": "u5394_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/True_Bangkok_United_FC/True_Bangkok_United_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/True_Bangkok_United_FC/True_Bangkok_United_FC_Local.png",
+      "bytes": 105158,
+      "sha256": "558abf88bc112856388d691265b07297fc3222c3f61c313d268f3b436584a190"
+    },
+    {
+      "kit_id": "u5394_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/True_Bangkok_United_FC/True_Bangkok_United_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/True_Bangkok_United_FC/True_Bangkok_United_FC_Visitante.png",
+      "bytes": 122266,
+      "sha256": "b0ac76e900525133962ef46c2e8a4d467d74c527e3fe3ef47fe541072946cc97"
+    },
+    {
+      "kit_id": "u5395_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Singha_Chiangrai_United/Singha_Chiangrai_United_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Singha_Chiangrai_United/Singha_Chiangrai_United_Portero.png",
+      "bytes": 120451,
+      "sha256": "cef4e05b05b90224e5bf0f3c662922af51147b29a2a160f0935d8bad246fcdc2"
+    },
+    {
+      "kit_id": "u5395_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Singha_Chiangrai_United/Singha_Chiangrai_United_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Singha_Chiangrai_United/Singha_Chiangrai_United_Local.png",
+      "bytes": 127744,
+      "sha256": "6e46c2e2a5baf12cc2070b88a29dcb87894a19da0bb5eaf48aac6f7cccdf9b93"
+    },
+    {
+      "kit_id": "u5395_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Singha_Chiangrai_United/Singha_Chiangrai_United_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Singha_Chiangrai_United/Singha_Chiangrai_United_Visitante.png",
+      "bytes": 95892,
+      "sha256": "6adcd1d48bd37d7f3ac1ef581644e0a76a47c77b8ce8856b65989c1cdf996001"
+    },
+    {
+      "kit_id": "u5401_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Port_FC/Port_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Port_FC/Port_FC_Portero.png",
+      "bytes": 117659,
+      "sha256": "2bf1339a67c506cfce9c81c478368493de6d5059ab5a3325d45355bad2724fdd"
+    },
+    {
+      "kit_id": "u5401_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Port_FC/Port_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Port_FC/Port_FC_Local.png",
+      "bytes": 117196,
+      "sha256": "3cdbe3842a8c04e9fc701ff7ab3e51f9bf8c3035758f1465c803648418284752"
+    },
+    {
+      "kit_id": "u5401_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Port_FC/Port_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Port_FC/Port_FC_Visitante.png",
+      "bytes": 90195,
+      "sha256": "2f33ee0b954d49120175cc59c3d86eebd51c1d2fd2111f66c9d326b544a3ea5f"
+    },
+    {
+      "kit_id": "u5402_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/PT_Prachuap_FC/PT_Prachuap_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/PT_Prachuap_FC/PT_Prachuap_FC_Portero.png",
+      "bytes": 113060,
+      "sha256": "fe031eccc9eb0ffe9e30376b3038bc88133a4ad306060f48c1deea7c09c40790"
+    },
+    {
+      "kit_id": "u5402_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/PT_Prachuap_FC/PT_Prachuap_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/PT_Prachuap_FC/PT_Prachuap_FC_Local.png",
+      "bytes": 113323,
+      "sha256": "6f9c64ba7dcb3bc14e8abd82fb5aa5f8742f018581a8da1259b8a76b4e0b9033"
+    },
+    {
+      "kit_id": "u5402_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/PT_Prachuap_FC/PT_Prachuap_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/PT_Prachuap_FC/PT_Prachuap_FC_Visitante.png",
+      "bytes": 112387,
+      "sha256": "b0c34f879e271cac0330c61525640ac7a2a2c95ec9dfb116d02883fb38c2470d"
+    },
+    {
+      "kit_id": "u5403_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Ratchaburi_FC/Ratchaburi_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Ratchaburi_FC/Ratchaburi_FC_Portero.png",
+      "bytes": 104113,
+      "sha256": "063bb0dbfc0efc55158632039acdbebf7b49e0e2a7a0d82d6513da814d56ae57"
+    },
+    {
+      "kit_id": "u5403_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Ratchaburi_FC/Ratchaburi_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Ratchaburi_FC/Ratchaburi_FC_Local.png",
+      "bytes": 109872,
+      "sha256": "12046322421f3144e984ec25941c747491eb881fb21db69a71d84b599ee01714"
+    },
+    {
+      "kit_id": "u5403_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Ratchaburi_FC/Ratchaburi_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Ratchaburi_FC/Ratchaburi_FC_Visitante.png",
+      "bytes": 107504,
+      "sha256": "b4941c8a0ed4fe472ea356aba5569e157be3506f1cd410ec6206ff0bb9897f3f"
+    },
+    {
+      "kit_id": "u5404_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Sukhothai_FC/Sukhothai_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Sukhothai_FC/Sukhothai_FC_Portero.png",
+      "bytes": 103010,
+      "sha256": "3e104e7266cb7fabc37292935bfddbb84e319c412968419e533217e3b15a2282"
+    },
+    {
+      "kit_id": "u5404_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Sukhothai_FC/Sukhothai_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Sukhothai_FC/Sukhothai_FC_Local.png",
+      "bytes": 112303,
+      "sha256": "ee1445cae073ed89d0bbd5843113a0a63612f5e85ed10f4bb2be225de56238ea"
+    },
+    {
+      "kit_id": "u5404_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Sukhothai_FC/Sukhothai_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Sukhothai_FC/Sukhothai_FC_Visitante.png",
+      "bytes": 127581,
+      "sha256": "dd99716deae08e042dd86296e1ccd06626623c5f3d331488121459c221e3c5bb"
+    },
+    {
+      "kit_id": "u5416_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Rayong_FC/Rayong_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Rayong_FC/Rayong_FC_Portero.png",
+      "bytes": 107914,
+      "sha256": "6ba10569950fb90c6969c562dfead08059dc9c9e876cc95485c641088f96d17a"
+    },
+    {
+      "kit_id": "u5416_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Rayong_FC/Rayong_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Rayong_FC/Rayong_FC_Local.png",
+      "bytes": 128483,
+      "sha256": "3b5588924667f390ac0977968987205a2ef640e6ed5fa9c37723b9fa50ca4ab0"
+    },
+    {
+      "kit_id": "u5416_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Rayong_FC/Rayong_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Rayong_FC/Rayong_FC_Visitante.png",
+      "bytes": 118735,
+      "sha256": "a272c5425fc2822aec26ddf2e7d2d10bd03f29a4ec0cfda13211ba9c4c86dffd"
+    },
+    {
+      "kit_id": "u5600_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Ayutthaya_United_FC/Ayutthaya_United_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Ayutthaya_United_FC/Ayutthaya_United_FC_Portero.png",
+      "bytes": 112023,
+      "sha256": "6a069b88cfae9bf52800c74cbede481dd4d575975347dcd3992ec0f0eb488f6c"
+    },
+    {
+      "kit_id": "u5600_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Ayutthaya_United_FC/Ayutthaya_United_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Ayutthaya_United_FC/Ayutthaya_United_FC_Local.png",
+      "bytes": 114805,
+      "sha256": "6c76f3ce4f3a0d9778c344ca91a04b45c97bdf8dbb40b5c408d2fb5f832aa264"
+    },
+    {
+      "kit_id": "u5600_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Ayutthaya_United_FC/Ayutthaya_United_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Ayutthaya_United_FC/Ayutthaya_United_FC_Visitante.png",
+      "bytes": 114337,
+      "sha256": "ddf5d4f7d8403e61a2edc5ea97a0d89c3f3ec43dc695dcf0ac83367039c0409e"
+    },
+    {
+      "kit_id": "u5675_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Uthai_Thani_FC/Uthai_Thani_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Uthai_Thani_FC/Uthai_Thani_FC_Portero.png",
+      "bytes": 111686,
+      "sha256": "918eecd4113a25ea3542e6b08c2f9fbdf2b88c5a5784191905c419b3b95a39a2"
+    },
+    {
+      "kit_id": "u5675_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Uthai_Thani_FC/Uthai_Thani_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Uthai_Thani_FC/Uthai_Thani_FC_Local.png",
+      "bytes": 104769,
+      "sha256": "c067ad9fd0eb8adc307ac48d28ce2abcdd83d4b3e827f9ccbdb0122b36f4e1dc"
+    },
+    {
+      "kit_id": "u5675_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Uthai_Thani_FC/Uthai_Thani_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Uthai_Thani_FC/Uthai_Thani_FC_Visitante.png",
+      "bytes": 118613,
+      "sha256": "138a8bd0fafac8c24ec9596c6e3b7a510b18548aef2647040d50c2c75e832fb5"
+    },
+    {
+      "kit_id": "u5829_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Lamphun_Warriors_FC/Lamphun_Warriors_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Lamphun_Warriors_FC/Lamphun_Warriors_FC_Portero.png",
+      "bytes": 127682,
+      "sha256": "f6d62bfe79b4cbff812fe2634e3ab329232a85ac37c4b1691898ddfef0fa5a2a"
+    },
+    {
+      "kit_id": "u5829_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Lamphun_Warriors_FC/Lamphun_Warriors_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Lamphun_Warriors_FC/Lamphun_Warriors_FC_Local.png",
+      "bytes": 93296,
+      "sha256": "5899453f349a64c0fb55a06906bb2cc37d7824028a1664cd6f6a511db6e66c67"
+    },
+    {
+      "kit_id": "u5829_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Lamphun_Warriors_FC/Lamphun_Warriors_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Lamphun_Warriors_FC/Lamphun_Warriors_FC_Visitante.png",
+      "bytes": 106091,
+      "sha256": "5ec6f4299cc0a7119438d540389a3fd9a63c81b9c46178494e985a4ef982953a"
+    },
+    {
+      "kit_id": "u6041_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Selangor_FC/Selangor_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Selangor_FC/Selangor_FC_Portero.png",
+      "bytes": 107763,
+      "sha256": "810d61251b1006eb207540805438411f9ba94d066628f736bdfd37cada33e6ac"
+    },
+    {
+      "kit_id": "u6041_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Selangor_FC/Selangor_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Selangor_FC/Selangor_FC_Local.png",
+      "bytes": 108868,
+      "sha256": "1748493c09fbbfac2bef8feb35667dd4fa9a5fac88b66c0807bb41b1273febf4"
+    },
+    {
+      "kit_id": "u6041_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Selangor_FC/Selangor_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Selangor_FC/Selangor_FC_Visitante.png",
+      "bytes": 109127,
+      "sha256": "f37078d7c76e725781be75a3ac4cf913b180a52809c054a42d0aeb15dd854ebf"
+    },
+    {
+      "kit_id": "u6087_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Sisaket_United_FC/Sisaket_United_FC_Portero.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Sisaket_United_FC/Sisaket_United_FC_Portero.png",
+      "bytes": 121430,
+      "sha256": "1973ba542d3164f818b5ad66cd138ad0f34162bec4111662665222cc4e022bf1"
+    },
+    {
+      "kit_id": "u6087_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Sisaket_United_FC/Sisaket_United_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Sisaket_United_FC/Sisaket_United_FC_Local.png",
+      "bytes": 125627,
+      "sha256": "5877305403eafa6e7e0aa4b6d04572533e82f993420cb40ad5d33cace628a724"
+    },
+    {
+      "kit_id": "u6087_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Sisaket_United_FC/Sisaket_United_FC_Visitante.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Sisaket_United_FC/Sisaket_United_FC_Visitante.png",
+      "bytes": 126841,
+      "sha256": "9a55be1f94ab68888e29417c845ec1815f613f0b4d842eac5d01e1c2d581a011"
+    },
+    {
+      "kit_id": "u6112_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuala_Lumpur_City_FC/Kuala_Lumpur_City_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuala_Lumpur_City_FC/Kuala_Lumpur_City_FC_Portero_Oficial.png",
+      "bytes": 134757,
+      "sha256": "3f3f1e076f10b1c2c92a3cc4d01b14577a37819ef8e8137b103ffaf7303ac423"
+    },
+    {
+      "kit_id": "u6112_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuala_Lumpur_City_FC/Kuala_Lumpur_City_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuala_Lumpur_City_FC/Kuala_Lumpur_City_FC_Local.png",
+      "bytes": 114478,
+      "sha256": "4f41316329358a9fa586b70c6d053d9c6118c7a1e74215be68c825760a4ca6a6"
+    },
+    {
+      "kit_id": "u6112_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuala_Lumpur_City_FC/Kuala_Lumpur_City_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuala_Lumpur_City_FC/Kuala_Lumpur_City_FC_Visitante_Oficial.png",
+      "bytes": 145934,
+      "sha256": "cd903765040d34b7fdf8823109e378444441c7dedcb0ee0d22920f50ccfcc525"
+    },
+    {
+      "kit_id": "u6113_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Terengganu_FC/Terengganu_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Terengganu_FC/Terengganu_FC_Portero_Oficial.png",
+      "bytes": 125885,
+      "sha256": "baf183811c5fb0e859262ba47261ad374da177f53a9b9c6a2b15015c3727fdca"
+    },
+    {
+      "kit_id": "u6113_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Terengganu_FC/Terengganu_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Terengganu_FC/Terengganu_FC_Local.png",
+      "bytes": 92934,
+      "sha256": "b4ee06110c9428eeac3fab471c9e0035a93de2ceca4377956d80ccf1b57f99be"
+    },
+    {
+      "kit_id": "u6113_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Terengganu_FC/Terengganu_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Terengganu_FC/Terengganu_FC_Visitante_Oficial.png",
+      "bytes": 145191,
+      "sha256": "699b0f71fb8fde3955325d7f721d05fd27c3f9cf042620bc08cb58f0a2ccfd24"
+    },
+    {
+      "kit_id": "u6200_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/DPMM_FC/DPMM_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/DPMM_FC/DPMM_FC_Portero_Oficial.png",
+      "bytes": 98827,
+      "sha256": "be97b720624ea5dd660c5a8b849ff3f7560784c529ce97c3d6f306367a3c38a1"
+    },
+    {
+      "kit_id": "u6200_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/DPMM_FC/DPMM_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/DPMM_FC/DPMM_FC_Local.png",
+      "bytes": 108567,
+      "sha256": "179bc68d9d09e5acc6506eb3d19965e002ee06f5932b1b13884d20e369b0c157"
+    },
+    {
+      "kit_id": "u6200_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/DPMM_FC/DPMM_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/DPMM_FC/DPMM_FC_Visitante_Oficial.png",
+      "bytes": 118279,
+      "sha256": "249313523bfc5b54ed8aaeada837ebae1d36cb34cc39feeb082a73506ba45ec0"
+    },
+    {
+      "kit_id": "u6201_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Star_City_FC/Star_City_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Star_City_FC/Star_City_FC_Portero_Oficial.png",
+      "bytes": 116818,
+      "sha256": "38937a428b2b80ad5685389837261375c2026f15a9f1b945a1af540f63d9e917"
+    },
+    {
+      "kit_id": "u6201_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Star_City_FC/Star_City_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Star_City_FC/Star_City_FC_Local.png",
+      "bytes": 106715,
+      "sha256": "0940ad9ba4317951d6402950251a60163ca3c47b13a4b347fc8272cbca6efd83"
+    },
+    {
+      "kit_id": "u6201_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Star_City_FC/Star_City_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Star_City_FC/Star_City_FC_Visitante_Oficial.png",
+      "bytes": 101336,
+      "sha256": "61686b8596fbc4726d94b76da30eacc3d384626e4408cb4eeb4b7d13f5760cc5"
+    },
+    {
+      "kit_id": "u6203_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuching_City_FC/Kuching_City_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuching_City_FC/Kuching_City_FC_Portero_Oficial.png",
+      "bytes": 110693,
+      "sha256": "a3ea88af055b4c5ee46692c32243c71ea1b86003171f85fff23441d7ba09efef"
+    },
+    {
+      "kit_id": "u6203_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuching_City_FC/Kuching_City_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuching_City_FC/Kuching_City_FC_Local.png",
+      "bytes": 94608,
+      "sha256": "c07f967c3c14fe4be885cd87848b13c2ef2b8351f5a1585cc3b94241bd321d5b"
+    },
+    {
+      "kit_id": "u6203_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuching_City_FC/Kuching_City_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kuching_City_FC/Kuching_City_FC_Visitante_Oficial.png",
+      "bytes": 97729,
+      "sha256": "a3a0a4d606c8bac22c7f4c6b1940616a2de976298538a2074516079b216cbecc"
+    },
+    {
+      "kit_id": "u6204_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Melaka_FC/Melaka_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Melaka_FC/Melaka_FC_Portero_Oficial.png",
+      "bytes": 100698,
+      "sha256": "c74c1285c2ee342c8ca27a4a54fda093a916d1d9e491dddf355d0c089e530a2f"
+    },
+    {
+      "kit_id": "u6204_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Melaka_FC/Melaka_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Melaka_FC/Melaka_FC_Local.png",
+      "bytes": 121854,
+      "sha256": "a870fe00a95a92ba44d48b765769558e8054247200e00cbf96937affb7c4be50"
+    },
+    {
+      "kit_id": "u6204_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Melaka_FC/Melaka_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Melaka_FC/Melaka_FC_Visitante_Oficial.png",
+      "bytes": 108653,
+      "sha256": "c862c38e02fd08ae4380e047eae6b1784c1be16c1a340d694af4befded851c5b"
+    },
+    {
+      "kit_id": "u6205_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Negeri_Sembilan_FC/Negeri_Sembilan_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Negeri_Sembilan_FC/Negeri_Sembilan_FC_Portero_Oficial.png",
+      "bytes": 108900,
+      "sha256": "dd6344c2833222674a80e25f9ced27d13840b2cf4b1f9dee3497ad79b300c7ce"
+    },
+    {
+      "kit_id": "u6205_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Negeri_Sembilan_FC/Negeri_Sembilan_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Negeri_Sembilan_FC/Negeri_Sembilan_FC_Local.png",
+      "bytes": 119865,
+      "sha256": "d5f57f648550f5dbd9e0f56579c953a6817da78a6f4e7362c0c3da541b9c6618"
+    },
+    {
+      "kit_id": "u6205_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Negeri_Sembilan_FC/Negeri_Sembilan_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Negeri_Sembilan_FC/Negeri_Sembilan_FC_Visitante_Oficial.png",
+      "bytes": 117973,
+      "sha256": "c851258d718b0995d8397d0f73573bfb0670f46c68badf48657b04b02160802c"
+    },
+    {
+      "kit_id": "u6207_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Penang_FC/Penang_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Penang_FC/Penang_FC_Portero_Oficial.png",
+      "bytes": 114206,
+      "sha256": "fbc137bd1394fed17e6e5a3612adeeb73afb1afd396891f318ecc7c3084ba411"
+    },
+    {
+      "kit_id": "u6207_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Penang_FC/Penang_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Penang_FC/Penang_FC_Local.png",
+      "bytes": 118191,
+      "sha256": "7eea2268f757e22d5ed2a03a4b0b29d46063da9e6357f16b1c68d70dbd58e86a"
+    },
+    {
+      "kit_id": "u6207_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Penang_FC/Penang_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Penang_FC/Penang_FC_Visitante_Oficial.png",
+      "bytes": 127548,
+      "sha256": "5bde4d38d60231983bed2008c80c5c9fbb92d51caa90d049691e28d7b3a325c8"
+    },
+    {
+      "kit_id": "u6208_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Sabah_FC/Sabah_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Sabah_FC/Sabah_FC_Portero_Oficial.png",
+      "bytes": 83214,
+      "sha256": "6edf8cb621f394d42ba8c5d33ff81f33620e1a1a45bdbee68d22ba09f49322e3"
+    },
+    {
+      "kit_id": "u6208_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Sabah_FC/Sabah_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Sabah_FC/Sabah_FC_Local.png",
+      "bytes": 101579,
+      "sha256": "3ccda055ba53f63d332f2a2650c3aba7a9e8fc1c41372b77edf9c339e2de2669"
+    },
+    {
+      "kit_id": "u6208_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Sabah_FC/Sabah_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Sabah_FC/Sabah_FC_Visitante_Oficial.png",
+      "bytes": 87408,
+      "sha256": "13be101fabdc14476848faac939aba99d7f38fe92f3330b89924f6f568800a5b"
+    },
+    {
+      "kit_id": "u6242_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Pattani_FC/Pattani_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Pattani_FC/Pattani_FC_Portero_Oficial.png",
+      "bytes": 107219,
+      "sha256": "32f7ee8a5bba4eb235d990e13d4f20ff497b440c815396fb8ee0447caf59fd81"
+    },
+    {
+      "kit_id": "u6242_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Pattani_FC/Pattani_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Pattani_FC/Pattani_FC_Local.png",
+      "bytes": 124248,
+      "sha256": "937bfe482eec89437d8b01d5b6706f009f6a9caf0e35958e82613de142145edf"
+    },
+    {
+      "kit_id": "u6242_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Pattani_FC/Pattani_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Pattani_FC/Pattani_FC_Visitante_Oficial.png",
+      "bytes": 109197,
+      "sha256": "2ada19424df598e602fbdad2467820b3531205d6f750bc0023c29f0ca38fb515"
+    },
+    {
+      "kit_id": "u6243_g1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Rasisalai_United_FC/Rasisalai_United_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Rasisalai_United_FC/Rasisalai_United_FC_Portero_Oficial.png",
+      "bytes": 111593,
+      "sha256": "0cf501e380f5a16587c31e9f44ce714303d6cdd23c1815045e11109284e1b2b3"
+    },
+    {
+      "kit_id": "u6243_p1",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Rasisalai_United_FC/Rasisalai_United_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Rasisalai_United_FC/Rasisalai_United_FC_Local.png",
+      "bytes": 114374,
+      "sha256": "cfcdfb155ea170280a9cbe0e719bc1451ae0d5f6bf94dc5c32660b50789988a9"
+    },
+    {
+      "kit_id": "u6243_p2",
+      "ruta": "Asia_-_Oceania/Hilux_Revo_Thai_League/Rasisalai_United_FC/Rasisalai_United_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/Hilux_Revo_Thai_League/Rasisalai_United_FC/Rasisalai_United_FC_Visitante_Oficial.png",
+      "bytes": 102804,
+      "sha256": "fde74ab407626b458d6d20492c0d984b2e621145cbd96e98b9cbfd0239ad79b8"
+    },
+    {
+      "kit_id": "u6295_g1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kelantan_Red_Warrior_FC/Kelantan_Red_Warrior_FC_Portero_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kelantan_Red_Warrior_FC/Kelantan_Red_Warrior_FC_Portero_Oficial.png",
+      "bytes": 102837,
+      "sha256": "83d4cd3140b3e275f52bb52448e07ab4428f80cfbb104b1a4c06c00d3babe679"
+    },
+    {
+      "kit_id": "u6295_p1",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kelantan_Red_Warrior_FC/Kelantan_Red_Warrior_FC_Local.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kelantan_Red_Warrior_FC/Kelantan_Red_Warrior_FC_Local.png",
+      "bytes": 106073,
+      "sha256": "a9e4cbfab06dc8433a5275ffa05abe5f7697457ffe575ee22ad731971338a63e"
+    },
+    {
+      "kit_id": "u6295_p2",
+      "ruta": "Asia_-_Oceania/UNIFI_LIGA_SUPER/Kelantan_Red_Warrior_FC/Kelantan_Red_Warrior_FC_Visitante_Oficial.png",
+      "archive_path": "png/Asia_-_Oceania/UNIFI_LIGA_SUPER/Kelantan_Red_Warrior_FC/Kelantan_Red_Warrior_FC_Visitante_Oficial.png",
+      "bytes": 94658,
+      "sha256": "97a74d75d196e00d9fc29a0b8f2231abbe86ed358356e080a1b85da57ef41601"
+    }
+  ]
+}

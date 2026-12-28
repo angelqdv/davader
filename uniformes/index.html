@@ -1211,7 +1211,7 @@
       text-decoration: none;
     }
 
-    /* ==== Filtro por estado de versión 6.2.0 ==== */
+    /* ==== Filtro por estado de versión 6.2.1 ==== */
     .version-filter-box {
       margin-top: 6px;
       padding: 14px 16px;
@@ -1381,7 +1381,7 @@
         <div class="stat-pill"><span id="lblTeams">Teams & Selections:</span> <strong id="statTeams">911</strong></div>
         <div class="stat-pill"><span id="lblLeagues">Leagues & Tournaments:</span> <strong id="statLeagues">43</strong></div>
         <div class="stat-pill"><span id="lblFormat">Format:</span> <strong>PNG 512×512</strong></div>
-        <div class="stat-pill"><span id="lblVersion">Version:</span> <strong id="statVersion">6.2.0</strong></div>
+        <div class="stat-pill"><span id="lblVersion">Version:</span> <strong id="statVersion">6.2.1</strong></div>
       </div>
     </header>
 
@@ -1448,11 +1448,11 @@
         </div>
       </div>
 
-      <!-- Filtro por estado de versión 6.2.0 -->
+      <!-- Filtro por estado de versión 6.2.1 -->
       <div class="version-filter-box">
         <div class="version-filter-header">
-          <div class="version-filter-title" id="versionFilterTitle">Version 6.2.0 &bull; Kit Status:</div>
-          <div class="version-filter-hint" id="versionFilterHint">Compare against the archived 6.0.1 catalog</div>
+          <div class="version-filter-title" id="versionFilterTitle">Version 6.2.1 &bull; Kit Status:</div>
+          <div class="version-filter-hint" id="versionFilterHint">Compare against the archived previous-version catalog</div>
         </div>
         <div class="version-pills-row" id="versionPillsRow">
           <button class="version-pill active" data-version="" onclick="selectVersionFilter('')">
@@ -1468,7 +1468,7 @@
             <span id="vpSameLabel">Unchanged</span><span class="vp-count" id="vpSameCount">0</span>
           </button>
           <button class="version-pill" data-version="historial" onclick="selectVersionFilter('historial')">
-            <span id="vpHistoryLabel">History (6.0.1)</span><span class="vp-count" id="vpHistoryCount">0</span>
+            <span id="vpHistoryLabel">History (archive)</span><span class="vp-count" id="vpHistoryCount">0</span>
           </button>
         </div>
       </div>
@@ -1476,9 +1476,9 @@
 
     <!-- Banner de Historial (uniformes retirados) -->
     <div class="history-banner" id="historyBanner">
-      <strong id="historyBannerTitle">History &mdash; archived 6.0.1 kits</strong>
+      <strong id="historyBannerTitle">History &mdash; archived previous-version kits</strong>
       <span id="historyBannerText">These kits were removed from the 6.2.0 main catalog. They are kept here with their original 6.0.1 assets for reference.</span>
-      <span class="history-version">6.0.1</span>
+      <span class="history-version">6.0.1 / 6.2.0</span>
     </div>
 
     <!-- Cuadrícula de Equipos -->
@@ -1551,23 +1551,23 @@
         lblFilterActive: "Filter:",
         allColors: "All Colors",
         txtAllColors: "All",
-        versionFilterTitle: "Version 6.2.0 - Kit Status:",
-        versionFilterHint: "Compare against the archived 6.0.1 catalog",
+        versionFilterTitle: "Version 6.2.1 - Kit Status:",
+        versionFilterHint: "Compare against the archived previous-version catalog",
         vpAll: "All",
         vpNew: "New",
         vpUpdated: "Updated",
         vpSame: "Unchanged",
-        vpHistory: "History (6.0.1)",
-        historyTitle: "History - 6.0.1 archive",
-        historyText: "Kits retired in 6.2.0 plus the original 6.0.1 version of updated kits. Their 6.0.1 assets are preserved here for reference.",
+        vpHistory: "History (archive)",
+        historyTitle: "History - archived versions",
+        historyText: "Kits retired from the main catalog and previous versions of updated kits. Their archived assets are preserved here for reference.",
         statusNuevo: "New",
         statusActualizado: "Updated",
         statusSinCambios: "Unchanged",
         statusRetirado: "Retired",
-        retiredFrom: "Retired from 6.2.0",
+        retiredFrom: "Retired from main catalog",
         viewCollection: "View Full Collection",
         silhouetteLabel: "Shirt, shorts & socks",
-        oldVersionLabel: "Original 6.0.1 image",
+        oldVersionLabel: "Previous version image",
         availableKits: "available kits",
         noResults: "No teams found matching the selected criteria.",
         footerCopy: "eFootball kit and texture archive. Compiled and organized by D.A.V.A.D.E.R.",
@@ -1629,23 +1629,23 @@
         lblFilterActive: "Filtro:",
         allColors: "Todos los Colores",
         txtAllColors: "Todos",
-        versionFilterTitle: "Versi\u00f3n 6.2.0 - Estado de los Uniformes:",
-        versionFilterHint: "Comparado con el cat\u00e1logo archivado 6.0.1",
+        versionFilterTitle: "Versi\u00f3n 6.2.1 - Estado de los Uniformes:",
+        versionFilterHint: "Comparado con el cat\u00e1logo archivado de versiones anteriores",
         vpAll: "Todos",
         vpNew: "Nuevos",
         vpUpdated: "Actualizados",
         vpSame: "Sin cambios",
-        vpHistory: "Historial (6.0.1)",
-        historyTitle: "Historial - archivo 6.0.1",
-        historyText: "Uniformes retirados en 6.2.0 y la versi\u00f3n original 6.0.1 de los uniformes actualizados. Sus im\u00e1genes 6.0.1 se conservan aqu\u00ed como referencia.",
+        vpHistory: "Historial (archivo)",
+        historyTitle: "Historial - versiones archivadas",
+        historyText: "Uniformes retirados del cat\u00e1logo principal y versiones anteriores de uniformes actualizados. Sus im\u00e1genes archivadas se conservan aqu\u00ed como referencia.",
         statusNuevo: "Nuevo",
         statusActualizado: "Actualizado",
         statusSinCambios: "Sin cambios",
         statusRetirado: "Retirado",
-        retiredFrom: "Retirado en 6.2.0",
+        retiredFrom: "Retirado del catálogo principal",
         viewCollection: "Ver Colección Completa",
         silhouetteLabel: "Camiseta, pantaloneta y medias",
-        oldVersionLabel: "Imagen original 6.0.1",
+        oldVersionLabel: "Imagen de versión anterior",
         availableKits: "uniformes disponibles",
         noResults: "No se encontraron equipos con los criterios de búsqueda seleccionados.",
         footerCopy: "Archivo de texturas y uniformes eFootball. Recopilación y organización por D.A.V.A.D.E.R.",
@@ -2145,7 +2145,7 @@
     }
 
     // ==========================================================
-    // FILTRO POR ESTADO DE VERSIÓN (6.2.0 / HISTORIAL 6.0.1)
+    // FILTRO POR ESTADO DE VERSIÓN (6.2.1 / HISTORIAL ARCHIVADO)
     // ==========================================================
     function isHistoryMode() {
       return selectedVersion === "historial";
